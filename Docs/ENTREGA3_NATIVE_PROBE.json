@@ -1,0 +1,77 @@
+{
+  "SoundNodeWavePlayer": {
+    "class": "<Object '/Script/Engine.SoundNodeWavePlayer' (0x0000018491CFDA80) Class 'Class'>",
+    "obj": "<Object '/Engine/Transient.SoundNodeWavePlayer_0' (0x00000184B1AA6C00) Class 'SoundNodeWavePlayer'>",
+    "props": {
+      "SoundWave": "ERROR Object: Property 'SoundWave' for attribute 'SoundWave' on 'SoundNodeWavePlayer' is protected and cannot be read",
+      "bLooping": "False",
+      "ChildNodes": "ERROR Object: Property 'ChildNodes' for attribute 'ChildNodes' on 'SoundNodeWavePlayer' is protected and cannot be read",
+      "PitchMin": "ERROR Object: Failed to find property 'PitchMin' for attribute 'PitchMin' on 'SoundNodeWavePlayer'",
+      "PitchMax": "ERROR Object: Failed to find property 'PitchMax' for attribute 'PitchMax' on 'SoundNodeWavePlayer'",
+      "VolumeMin": "ERROR Object: Failed to find property 'VolumeMin' for attribute 'VolumeMin' on 'SoundNodeWavePlayer'",
+      "Weights": "ERROR Object: Failed to find property 'Weights' for attribute 'Weights' on 'SoundNodeWavePlayer'"
+    }
+  },
+  "SoundNodeRandom": {
+    "class": "<Object '/Script/Engine.SoundNodeRandom' (0x0000018491CFE480) Class 'Class'>",
+    "obj": "<Object '/Engine/Transient.SoundNodeRandom_0' (0x00000184B1AA6B60) Class 'SoundNodeRandom'>",
+    "props": {
+      "SoundWave": "ERROR Object: Failed to find property 'SoundWave' for attribute 'SoundWave' on 'SoundNodeRandom'",
+      "bLooping": "ERROR Object: Failed to find property 'bLooping' for attribute 'bLooping' on 'SoundNodeRandom'",
+      "ChildNodes": "ERROR Object: Property 'ChildNodes' for attribute 'ChildNodes' on 'SoundNodeRandom' is protected and cannot be read",
+      "PitchMin": "ERROR Object: Failed to find property 'PitchMin' for attribute 'PitchMin' on 'SoundNodeRandom'",
+      "PitchMax": "ERROR Object: Failed to find property 'PitchMax' for attribute 'PitchMax' on 'SoundNodeRandom'",
+      "VolumeMin": "ERROR Object: Failed to find property 'VolumeMin' for attribute 'VolumeMin' on 'SoundNodeRandom'",
+      "Weights": "[]"
+    }
+  },
+  "SoundNodeModulator": {
+    "class": "<Object '/Script/Engine.SoundNodeModulator' (0x0000018491CFF100) Class 'Class'>",
+    "obj": "<Object '/Engine/Transient.SoundNodeModulator_0' (0x00000184B1A72C50) Class 'SoundNodeModulator'>",
+    "props": {
+      "SoundWave": "ERROR Object: Failed to find property 'SoundWave' for attribute 'SoundWave' on 'SoundNodeModulator'",
+      "bLooping": "ERROR Object: Failed to find property 'bLooping' for attribute 'bLooping' on 'SoundNodeModulator'",
+      "ChildNodes": "ERROR Object: Property 'ChildNodes' for attribute 'ChildNodes' on 'SoundNodeModulator' is protected and cannot be read",
+      "PitchMin": "0.949999988079071",
+      "PitchMax": "1.0499999523162842",
+      "VolumeMin": "0.949999988079071",
+      "Weights": "ERROR Object: Failed to find property 'Weights' for attribute 'Weights' on 'SoundNodeModulator'"
+    }
+  },
+  "BP_ArcherTower": {
+    "NewVariables": "ERROR Blueprint: Property 'NewVariables' for attribute 'NewVariables' on 'Blueprint' is protected and cannot be read",
+    "FunctionGraphs": "ERROR Blueprint: Property 'FunctionGraphs' for attribute 'FunctionGraphs' on 'Blueprint' is protected and cannot be read",
+    "UbergraphPages": "ERROR Blueprint: Property 'UbergraphPages' for attribute 'UbergraphPages' on 'Blueprint' is protected and cannot be read",
+    "SimpleConstructionScript": "ERROR Blueprint: Property 'SimpleConstructionScript' for attribute 'SimpleConstructionScript' on 'Blueprint' is protected and cannot be read"
+  },
+  "BP_Enemy_Base": {
+    "NewVariables": "ERROR Blueprint: Property 'NewVariables' for attribute 'NewVariables' on 'Blueprint' is protected and cannot be read",
+    "FunctionGraphs": "ERROR Blueprint: Property 'FunctionGraphs' for attribute 'FunctionGraphs' on 'Blueprint' is protected and cannot be read",
+    "UbergraphPages": "ERROR Blueprint: Property 'UbergraphPages' for attribute 'UbergraphPages' on 'Blueprint' is protected and cannot be read",
+    "SimpleConstructionScript": "ERROR Blueprint: Property 'SimpleConstructionScript' for attribute 'SimpleConstructionScript' on 'Blueprint' is protected and cannot be read"
+  },
+  "BP_EnemySpawner": {
+    "NewVariables": "ERROR Blueprint: Property 'NewVariables' for attribute 'NewVariables' on 'Blueprint' is protected and cannot be read",
+    "FunctionGraphs": "ERROR Blueprint: Property 'FunctionGraphs' for attribute 'FunctionGraphs' on 'Blueprint' is protected and cannot be read",
+    "UbergraphPages": "ERROR Blueprint: Property 'UbergraphPages' for attribute 'UbergraphPages' on 'Blueprint' is protected and cannot be read",
+    "SimpleConstructionScript": "ERROR Blueprint: Property 'SimpleConstructionScript' for attribute 'SimpleConstructionScript' on 'Blueprint' is protected and cannot be read"
+  },
+  "BP_BuildPedestal": {
+    "NewVariables": "ERROR Blueprint: Property 'NewVariables' for attribute 'NewVariables' on 'Blueprint' is protected and cannot be read",
+    "FunctionGraphs": "ERROR Blueprint: Property 'FunctionGraphs' for attribute 'FunctionGraphs' on 'Blueprint' is protected and cannot be read",
+    "UbergraphPages": "ERROR Blueprint: Property 'UbergraphPages' for attribute 'UbergraphPages' on 'Blueprint' is protected and cannot be read",
+    "SimpleConstructionScript": "ERROR Blueprint: Property 'SimpleConstructionScript' for attribute 'SimpleConstructionScript' on 'Blueprint' is protected and cannot be read"
+  },
+  "BP_TD_GameMode": {
+    "NewVariables": "ERROR Blueprint: Property 'NewVariables' for attribute 'NewVariables' on 'Blueprint' is protected and cannot be read",
+    "FunctionGraphs": "ERROR Blueprint: Property 'FunctionGraphs' for attribute 'FunctionGraphs' on 'Blueprint' is protected and cannot be read",
+    "UbergraphPages": "ERROR Blueprint: Property 'UbergraphPages' for attribute 'UbergraphPages' on 'Blueprint' is protected and cannot be read",
+    "SimpleConstructionScript": "ERROR Blueprint: Property 'SimpleConstructionScript' for attribute 'SimpleConstructionScript' on 'Blueprint' is protected and cannot be read"
+  },
+  "BP_TD_PlayerController": {
+    "NewVariables": "ERROR Blueprint: Property 'NewVariables' for attribute 'NewVariables' on 'Blueprint' is protected and cannot be read",
+    "FunctionGraphs": "ERROR Blueprint: Property 'FunctionGraphs' for attribute 'FunctionGraphs' on 'Blueprint' is protected and cannot be read",
+    "UbergraphPages": "ERROR Blueprint: Property 'UbergraphPages' for attribute 'UbergraphPages' on 'Blueprint' is protected and cannot be read",
+    "SimpleConstructionScript": "ERROR Blueprint: Property 'SimpleConstructionScript' for attribute 'SimpleConstructionScript' on 'Blueprint' is protected and cannot be read"
+  }
+}

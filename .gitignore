@@ -1,0 +1,33 @@
+# ==============================================================================
+# Unreal Engine 4.27 — Pastas e arquivos gerados automaticamente
+# ==============================================================================
+Saved/
+Intermediate/
+DerivedDataCache/
+Build/
+Binaries/
+.vs/
+.vscode/
+.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.user
+*.log
+*.tmp
+*.bak
+
+# Arquivos de sistema
+Thumbs.db
+.DS_Store
+
+# ==============================================================================
+# Pastas e arquivos auxiliares locais (fora da entrega do jogo)
+# ==============================================================================
+Tools/
+_Assets_Originais/
+AGENTS.md
+GUIA_FINAL_NOS.md
+*.t3d

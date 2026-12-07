@@ -1,0 +1,9 @@
+---,TotalInimigos,IntervaloSpawn,TempoAntesDaOnda,VelocidadeInimigo,TipoInimigo,VidaMax,ArmaduraPercentual,DanoNoCastelo,RecompensaOuro,Escala,bContinuarMesmaOnda
+1,8,2.4,3.0,220.0,Normal,100.0,0.0,20,10,2.0,False
+2,2,2.0,5.0,150.0,Tanque,220.0,0.30,30,20,2.2,True
+3,6,1.0,1.5,315.0,Corredor,60.0,0.0,10,8,1.85,True
+4,4,1.6,1.5,220.0,Normal,100.0,0.0,20,10,2.0,False
+5,3,1.8,6.0,150.0,Tanque,220.0,0.30,30,20,2.2,True
+6,6,0.95,1.5,315.0,Corredor,60.0,0.0,10,8,1.85,True
+7,5,1.4,1.5,220.0,Normal,100.0,0.0,20,10,2.0,True
+8,1,1.0,2.0,140.0,Chefe,600.0,0.20,75,80,2.8,False

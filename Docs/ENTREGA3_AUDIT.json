@@ -1,0 +1,104 @@
+{
+  "cues": [],
+  "errors": [
+    "SC_BGM_Battle: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set",
+    "SC_ArrowShoot: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set",
+    "SC_ArrowHit: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set",
+    "SC_EnemyDeath: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set",
+    "SC_BuildTower: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set",
+    "SC_BuildError: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set",
+    "SC_CastleDamage: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set",
+    "SC_ButtonClick: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set",
+    "SC_Victory: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set",
+    "SC_Defeat: SoundCueFactoryNew: Property 'InitialSoundWaves' for attribute 'InitialSoundWaves' on 'SoundCueFactoryNew' is protected and cannot be set"
+  ],
+  "audit": {
+    "BP_ArcherTower": {
+      "vars": [],
+      "events": [],
+      "component_templates": []
+    },
+    "BP_Enemy_Base": {
+      "vars": [
+        {
+          "name": "RotaSpline",
+          "type": "object",
+          "default": "None",
+          "descriptor": "NewVariables(0)=(VarName=\"RotaSpline\",VarGuid=32B3C89E45CCBCE3DECA96B7BE737348,VarType=(PinCategory=\"object\",PinSubCategoryObject=Class'\"/Script/Engine.SplineComponent\"'),FriendlyName=\"Rota Spline\",Category=NSLOCTEXT(\"KismetSchema\", \"Default\", \"Default\"),PropertyFlags=5,MetaDataArray=((DataKey=\"MultiLine\",DataValue=\"true\"),(DataKey=\"ExposeOnSpawn\",DataValue=\"true\")))"
+        },
+        {
+          "name": "DistanciaPercorrida",
+          "type": "float",
+          "default": "0.0",
+          "descriptor": "NewVariables(1)=(VarName=\"DistanciaPercorrida\",VarGuid=744E43BC4CE316521BEA38B35E101787,VarType=(PinCategory=\"float\"),FriendlyName=\"Distancia Percorrida\",Category=NSLOCTEXT(\"KismetSchema\", \"Default\", \"Default\"),PropertyFlags=65541,MetaDataArray=((DataKey=\"MultiLine\",DataValue=\"true\")))"
+        },
+        {
+          "name": "Velocidade",
+          "type": "float",
+          "default": "220.0",
+          "descriptor": "NewVariables(2)=(VarName=\"Velocidade\",VarGuid=89AB34C54447BD9038924CBDB0EF35F2,VarType=(PinCategory=\"float\"),FriendlyName=\"Velocidade\",Category=NSLOCTEXT(\"KismetSchema\", \"Default\", \"Default\"),PropertyFlags=65541,MetaDataArray=((DataKey=\"MultiLine\",DataValue=\"true\")))"
+        },
+        {
+          "name": "bChegou",
+          "type": "bool",
+          "default": "False",
+          "descriptor": "NewVariables(3)=(VarName=\"bChegou\",VarGuid=758B56634BFFC84B0FC4A2BBC118A0ED,VarType=(PinCategory=\"bool\"),FriendlyName=\"Chegou\",Category=NSLOCTEXT(\"KismetSchema\", \"Default\", \"Default\"),PropertyFlags=65541,MetaDataArray=((DataKey=\"MultiLine\",DataValue=\"true\")))"
+        }
+      ],
+      "events": [],
+      "component_templates": []
+    },
+    "BP_EnemySpawner": {
+      "vars": [
+        {
+          "name": "IntervaloSpawn",
+          "type": "float",
+          "default": "2.5",
+          "descriptor": "NewVariables(0)=(VarName=\"IntervaloSpawn\",VarGuid=08E79338410ACA10ECB612A4FA2371AE,VarType=(PinCategory=\"float\"),FriendlyName=\"Intervalo Spawn\",Category=NSLOCTEXT(\"KismetSchema\", \"Default\", \"Default\"),PropertyFlags=65541,MetaDataArray=((DataKey=\"MultiLine\",DataValue=\"true\")))"
+        },
+        {
+          "name": "TotalInimigos",
+          "type": "int",
+          "default": "12",
+          "descriptor": "NewVariables(1)=(VarName=\"TotalInimigos\",VarGuid=EFC55A4B4E1142380CDE07995747C327,VarType=(PinCategory=\"int\"),FriendlyName=\"Total Inimigos\",Category=NSLOCTEXT(\"KismetSchema\", \"Default\", \"Default\"),PropertyFlags=65541,MetaDataArray=((DataKey=\"MultiLine\",DataValue=\"true\")))"
+        },
+        {
+          "name": "InimigosSpawnados",
+          "type": "int",
+          "default": "0",
+          "descriptor": "NewVariables(2)=(VarName=\"InimigosSpawnados\",VarGuid=FEC1D2334942E38B8011F389456700E2,VarType=(PinCategory=\"int\"),FriendlyName=\"Inimigos Spawnados\",Category=NSLOCTEXT(\"KismetSchema\", \"Default\", \"Default\"),PropertyFlags=65541,MetaDataArray=((DataKey=\"MultiLine\",DataValue=\"true\")))"
+        }
+      ],
+      "events": [
+        "SpawnarInimigo"
+      ],
+      "component_templates": []
+    },
+    "BP_BuildPedestal": {
+      "vars": [
+        {
+          "name": "bOcupado",
+          "type": "bool",
+          "default": "False",
+          "descriptor": "NewVariables(0)=(VarName=\"bOcupado\",VarGuid=160C7E8C4FDAEF9BD0FC75A80A26CD44,VarType=(PinCategory=\"bool\"),FriendlyName=\"Ocupado\",Category=NSLOCTEXT(\"KismetSchema\", \"Default\", \"Default\"),PropertyFlags=65541,MetaDataArray=((DataKey=\"MultiLine\",DataValue=\"true\")))"
+        }
+      ],
+      "events": [
+        "ConstruirTorre"
+      ],
+      "component_templates": []
+    },
+    "BP_TD_GameMode": {
+      "vars": [],
+      "events": [],
+      "component_templates": []
+    },
+    "BP_TD_PlayerController": {
+      "vars": [],
+      "events": [
+        "InpActEvt_LeftMouseButton_K2Node_InputKeyEvent_0"
+      ],
+      "component_templates": []
+    }
+  }
+}

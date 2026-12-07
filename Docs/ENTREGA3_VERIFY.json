@@ -1,0 +1,452 @@
+{
+  "assets": {
+    "/Game/TowerDefense/Audio/BGM_BattleTheme.BGM_BattleTheme": {
+      "class": "SoundWave",
+      "looping": "True",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_Music.SCl_Music' (0x000001D9A6FDEBE0) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_ArrowHit.SC_ArrowHit": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_ArrowShoot.SC_ArrowShoot": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_BGM_Battle.SC_BGM_Battle": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_Music.SCl_Music' (0x000001D9A6FDEBE0) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_BuildError.SC_BuildError": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_BuildTower.SC_BuildTower": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_ButtonClick.SC_ButtonClick": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_CastleDamage.SC_CastleDamage": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_Defeat.SC_Defeat": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_EnemyDeath.SC_EnemyDeath": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SC_Victory.SC_Victory": {
+      "class": "SoundCue",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SCl_Music.SCl_Music": {
+      "class": "SoundClass"
+    },
+    "/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX": {
+      "class": "SoundClass"
+    },
+    "/Game/TowerDefense/Audio/SFX_ArrowHit_01.SFX_ArrowHit_01": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_ArrowHit_02.SFX_ArrowHit_02": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_ArrowShoot_01.SFX_ArrowShoot_01": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_ArrowShoot_02.SFX_ArrowShoot_02": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_ArrowShoot_03.SFX_ArrowShoot_03": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_BuildError.SFX_BuildError": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_BuildTower.SFX_BuildTower": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_ButtonClick.SFX_ButtonClick": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_CastleDamage.SFX_CastleDamage": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_Defeat.SFX_Defeat": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_EnemyDeath_01.SFX_EnemyDeath_01": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_EnemyDeath_02.SFX_EnemyDeath_02": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SFX_Victory.SFX_Victory": {
+      "class": "SoundWave",
+      "looping": "False",
+      "sound_class_object": "<Object '/Game/TowerDefense/Audio/SCl_SFX.SCl_SFX' (0x000001D9A6FDE400) Class 'SoundClass'>"
+    },
+    "/Game/TowerDefense/Audio/SM_Master.SM_Master": {
+      "class": "SoundMix"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Banner.T_UI_Banner": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Banner_Slots.T_UI_Banner_Slots": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_BigBar_Base.T_UI_BigBar_Base": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_BigBar_Fill.T_UI_BigBar_Fill": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_BigBlueButton_Pressed.T_UI_BigBlueButton_Pressed": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_BigBlueButton_Regular.T_UI_BigBlueButton_Regular": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_BigRedButton_Pressed.T_UI_BigRedButton_Pressed": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_BigRedButton_Regular.T_UI_BigRedButton_Regular": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_BigRibbons.T_UI_BigRibbons": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_01.T_UI_Icon_01": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_02.T_UI_Icon_02": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_03.T_UI_Icon_03": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_04.T_UI_Icon_04": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_05.T_UI_Icon_05": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_06.T_UI_Icon_06": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_07.T_UI_Icon_07": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_08.T_UI_Icon_08": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_09.T_UI_Icon_09": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_10.T_UI_Icon_10": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_11.T_UI_Icon_11": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_Icon_12.T_UI_Icon_12": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallBar_Base.T_UI_SmallBar_Base": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallBar_Fill.T_UI_SmallBar_Fill": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallBlueRoundButton_Pressed.T_UI_SmallBlueRoundButton_Pressed": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallBlueRoundButton_Regular.T_UI_SmallBlueRoundButton_Regular": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallBlueSquareButton_Pressed.T_UI_SmallBlueSquareButton_Pressed": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallBlueSquareButton_Regular.T_UI_SmallBlueSquareButton_Regular": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallRedRoundButton_Pressed.T_UI_SmallRedRoundButton_Pressed": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallRedRoundButton_Regular.T_UI_SmallRedRoundButton_Regular": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallRedSquareButton_Pressed.T_UI_SmallRedSquareButton_Pressed": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallRedSquareButton_Regular.T_UI_SmallRedSquareButton_Regular": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_SmallRibbons.T_UI_SmallRibbons": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_TinyRoundBlueButton.T_UI_TinyRoundBlueButton": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_TinyRoundRedButton.T_UI_TinyRoundRedButton": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_TinySquareBlueButton.T_UI_TinySquareBlueButton": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/Textures/T_UI_TinySquareRedButton.T_UI_TinySquareRedButton": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_EDITOR_ICON: 7>"
+    },
+    "/Game/TowerDefense/UI/WBP_EndGame.WBP_EndGame": {
+      "class": "WidgetBlueprint"
+    },
+    "/Game/TowerDefense/UI/WBP_EndGame.WBP_EndGame_C": {
+      "class": "WidgetBlueprintGeneratedClass"
+    },
+    "/Game/TowerDefense/UI/WBP_HUD.WBP_HUD": {
+      "class": "WidgetBlueprint"
+    },
+    "/Game/TowerDefense/UI/WBP_HUD.WBP_HUD_C": {
+      "class": "WidgetBlueprintGeneratedClass"
+    },
+    "/Game/TowerDefense/UI/WBP_MainMenu.WBP_MainMenu": {
+      "class": "WidgetBlueprint"
+    },
+    "/Game/TowerDefense/UI/WBP_MainMenu.WBP_MainMenu_C": {
+      "class": "WidgetBlueprintGeneratedClass"
+    },
+    "/Game/TowerDefense/UI/WBP_PauseMenu.WBP_PauseMenu": {
+      "class": "WidgetBlueprint"
+    },
+    "/Game/TowerDefense/UI/WBP_PauseMenu.WBP_PauseMenu_C": {
+      "class": "WidgetBlueprintGeneratedClass"
+    },
+    "/Game/Art/TinySwords/Effects/FB_ArrowHit.FB_ArrowHit": {
+      "class": "PaperFlipbook",
+      "key_frames": "[{}, {}, {}, {}, {}, {}, {}, {}, {}, {}]",
+      "frames_per_second": "16.0"
+    },
+    "/Game/Art/TinySwords/Effects/FB_BuildDust.FB_BuildDust": {
+      "class": "PaperFlipbook",
+      "key_frames": "[{}, {}, {}, {}, {}, {}, {}, {}]",
+      "frames_per_second": "16.0"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_00.SPR_ArrowHit_00": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_01.SPR_ArrowHit_01": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_02.SPR_ArrowHit_02": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_03.SPR_ArrowHit_03": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_04.SPR_ArrowHit_04": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_05.SPR_ArrowHit_05": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_06.SPR_ArrowHit_06": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_07.SPR_ArrowHit_07": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_08.SPR_ArrowHit_08": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_09.SPR_ArrowHit_09": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_00.SPR_BuildDust_00": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_01.SPR_BuildDust_01": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_02.SPR_BuildDust_02": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_03.SPR_BuildDust_03": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_04.SPR_BuildDust_04": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_05.SPR_BuildDust_05": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_06.SPR_BuildDust_06": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_07.SPR_BuildDust_07": {
+      "class": "PaperSprite"
+    },
+    "/Game/Art/TinySwords/Effects/T_ArrowHit.T_ArrowHit": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    },
+    "/Game/Art/TinySwords/Effects/T_BuildDust.T_BuildDust": {
+      "class": "Texture2D",
+      "filter": "<TextureFilter.TF_NEAREST: 0>",
+      "mip_gen_settings": "<TextureMipGenSettings.TMGS_NO_MIPMAPS: 13>",
+      "compression_settings": "<TextureCompressionSettings.TC_DEFAULT: 0>"
+    }
+  },
+  "components": {},
+  "cue_shells": [
+    "/Game/TowerDefense/Audio/SC_BGM_Battle",
+    "/Game/TowerDefense/Audio/SC_ArrowShoot",
+    "/Game/TowerDefense/Audio/SC_ArrowHit",
+    "/Game/TowerDefense/Audio/SC_EnemyDeath",
+    "/Game/TowerDefense/Audio/SC_BuildTower",
+    "/Game/TowerDefense/Audio/SC_BuildError",
+    "/Game/TowerDefense/Audio/SC_CastleDamage",
+    "/Game/TowerDefense/Audio/SC_ButtonClick",
+    "/Game/TowerDefense/Audio/SC_Victory",
+    "/Game/TowerDefense/Audio/SC_Defeat"
+  ]
+}

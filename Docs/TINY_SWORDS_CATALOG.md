@@ -1,0 +1,1404 @@
+# CatÃ¡logo de assets â€” Tiny Swords
+
+InventÃ¡rio somente leitura de `_Assets_Originais`. PNGs tiveram assinatura, IHDR e dimensÃµes conferidos por leitura dos bytes 16â€“23. Arquivos Aseprite/ASE foram inventariados sem interpretar o cabeÃ§alho. IdentificaÃ§Ã£o visual fina permanece pendente quando indicada.
+
+## Estrutura e contagens
+
+- **Buildings**: 40 arquivos catalogados.
+- **Outros**: 428 arquivos catalogados.
+- **Particle FX**: 9 arquivos catalogados.
+- **Terrain**: 72 arquivos catalogados.
+- **UI Elements**: 77 arquivos catalogados.
+- **Units**: 230 arquivos catalogados.
+
+Pastas do pacote observadas: Terrain, Buildings, Units, Particle FX e UI Elements. Arquivos em raiz ou diretÃ³rios adicionais entram em **Outros**.
+
+## A. Terreno â€” grama, Ã¡gua, penhascos, pontes, elevaÃ§Ãµes e tilesets
+
+Tilesets e elementos do terreno sÃ£o confirmados pela pasta/nome. Quais tiles representam Ã¡gua, penhascos ou pontes precisa ser confirmado visualmente.
+
+Arquivos catalogados nesta pasta: **72**.
+
+Principais folhas/candidatos por nome (resoluÃ§Ã£o):
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_01.png` â€” 1024 Ã— 64 px
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_02.png` â€” 1024 Ã— 64 px
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_03.png` â€” 1024 Ã— 64 px
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_04.png` â€” 1024 Ã— 64 px
+- `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\Sheep_Idle.png` â€” 768 Ã— 128 px
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color1.png` â€” 576 Ã— 384 px
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color2.png` â€” 576 Ã— 384 px
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color3.png` â€” 576 Ã— 384 px
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color4.png` â€” 576 Ã— 384 px
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color5.png` â€” 576 Ã— 384 px
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Water Background color.png` â€” 64 Ã— 64 px
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Water Foam.png` â€” 3072 Ã— 192 px
+
+InventÃ¡rio completo:
+
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushe1.png` â€” 1024 Ã— 128 px â€” 3967 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushe2.png` â€” 1024 Ã— 128 px â€” 2815 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushe3.png` â€” 1024 Ã— 128 px â€” 7879 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushe4.png` â€” 1024 Ã— 128 px â€” 3860 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushes.aseprite` â€” 29993 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds.aseprite` â€” 14097 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_01.png` â€” 576 Ã— 256 px â€” 4611 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_02.png` â€” 576 Ã— 256 px â€” 3086 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_03.png` â€” 576 Ã— 256 px â€” 2195 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_04.png` â€” 576 Ã— 256 px â€” 1510 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_05.png` â€” 576 Ã— 256 px â€” 4046 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_06.png` â€” 576 Ã— 256 px â€” 2973 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_07.png` â€” 576 Ã— 256 px â€” 2207 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_08.png` â€” 576 Ã— 256 px â€” 1479 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_01.aseprite` â€” 20506 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_01.png` â€” 1024 Ã— 64 px â€” 3518 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_02.aseprite` â€” 20506 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_02.png` â€” 1024 Ã— 64 px â€” 4906 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_03.aseprite` â€” 20506 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_03.png` â€” 1024 Ã— 64 px â€” 3817 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_04.aseprite` â€” 20506 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_04.png` â€” 1024 Ã— 64 px â€” 5881 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\Rock1.png` â€” 64 Ã— 64 px â€” 577 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\Rock2.png` â€” 64 Ã— 64 px â€” 805 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\Rock3.png` â€” 64 Ã— 64 px â€” 606 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\Rock4.png` â€” 64 Ã— 64 px â€” 900 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rubber Duck\Rubber Duck.aseprite` â€” 1231 bytes
+- `Tiny Swords (Free Pack)\Terrain\Decorations\Rubber Duck\Rubber duck.png` â€” 96 Ã— 32 px â€” 1090 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Resource\Gold Resource.aseprite` â€” 2439 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Resource\Gold_Resource.png` â€” 128 Ã— 128 px â€” 682 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Resource\Gold_Resource_Highlight.png` â€” 768 Ã— 128 px â€” 1907 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 1.png` â€” 128 Ã— 128 px â€” 802 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 1_Highlight.png` â€” 768 Ã— 128 px â€” 2150 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 2.png` â€” 128 Ã— 128 px â€” 797 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 2_Highlight.png` â€” 768 Ã— 128 px â€” 2117 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 3.png` â€” 128 Ã— 128 px â€” 1275 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 3_Highlight.png` â€” 768 Ã— 128 px â€” 3604 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 4.png` â€” 128 Ã— 128 px â€” 1364 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 4_Highlight.png` â€” 768 Ã— 128 px â€” 3897 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 5.png` â€” 128 Ã— 128 px â€” 2099 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 5_Highlight.png` â€” 768 Ã— 128 px â€” 6192 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 6.png` â€” 128 Ã— 128 px â€” 2146 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 6_Highlight.png` â€” 768 Ã— 128 px â€” 5802 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stones.aseprite` â€” 35957 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Meat Resource\Meat Resource.png` â€” 64 Ã— 64 px â€” 1118 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\Sheep.aseprite` â€” 17812 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\Sheep_Grass.png` â€” 1536 Ã— 128 px â€” 4961 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\Sheep_Idle.png` â€” 768 Ã— 128 px â€” 2813 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\Sheep_Move.png` â€” 512 Ã— 128 px â€” 3131 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Tools\Tool_01.png` â€” 64 Ã— 64 px â€” 636 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Tools\Tool_02.png` â€” 64 Ã— 64 px â€” 607 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Tools\Tool_03.png` â€” 64 Ã— 64 px â€” 449 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Tools\Tool_04.png` â€” 64 Ã— 64 px â€” 543 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Stump 1.png` â€” 192 Ã— 256 px â€” 1233 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Stump 2.png` â€” 192 Ã— 256 px â€” 1133 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Stump 3.png` â€” 192 Ã— 256 px â€” 914 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Stump 4.png` â€” 192 Ã— 256 px â€” 810 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Tree1.png` â€” 1536 Ã— 256 px â€” 16015 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Tree2.png` â€” 1536 Ã— 256 px â€” 17892 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Tree3.png` â€” 1536 Ã— 192 px â€” 14564 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Tree4.png` â€” 1536 Ã— 192 px â€” 10700 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Trees.aseprite` â€” 82301 bytes
+- `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Wood Resource\Wood Resource.png` â€” 64 Ã— 64 px â€” 813 bytes
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Shadow.png` â€” 192 Ã— 192 px â€” 995 bytes
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color1.png` â€” 576 Ã— 384 px â€” 40222 bytes
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color2.png` â€” 576 Ã— 384 px â€” 40334 bytes
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color3.png` â€” 576 Ã— 384 px â€” 40184 bytes
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color4.png` â€” 576 Ã— 384 px â€” 40211 bytes
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color5.png` â€” 576 Ã— 384 px â€” 40342 bytes
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Water Background color.png` â€” 64 Ã— 64 px â€” 222 bytes
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Water Foam.aseprite` â€” 175276 bytes
+- `Tiny Swords (Free Pack)\Terrain\Tileset\Water Foam.png` â€” 3072 Ã— 192 px â€” 10835 bytes
+
+## B. ConstruÃ§Ãµes â€” casas, torres, castelos e candidatos a bases dos pedestais
+
+Castle, Tower, Archery, Barracks, Monastery e casas sÃ£o classificados pelos nomes. Castelos azuis sÃ£o candidatos Ã  base aliada; torres/Archery azuis sÃ£o candidatas a defesa. NÃ£o hÃ¡ confirmaÃ§Ã£o de cinco pedestais prontos; avaliar recortes visualmente.
+
+Arquivos catalogados nesta pasta: **40**.
+
+InventÃ¡rio completo:
+
+- `Tiny Swords (Free Pack)\Buildings\Black Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10170 bytes
+- `Tiny Swords (Free Pack)\Buildings\Black Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9915 bytes
+- `Tiny Swords (Free Pack)\Buildings\Black Buildings\Castle.png` â€” 320 Ã— 256 px â€” 17094 bytes
+- `Tiny Swords (Free Pack)\Buildings\Black Buildings\House1.png` â€” 128 Ã— 192 px â€” 5282 bytes
+- `Tiny Swords (Free Pack)\Buildings\Black Buildings\House2.png` â€” 128 Ã— 192 px â€” 5958 bytes
+- `Tiny Swords (Free Pack)\Buildings\Black Buildings\House3.png` â€” 128 Ã— 192 px â€” 4418 bytes
+- `Tiny Swords (Free Pack)\Buildings\Black Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11279 bytes
+- `Tiny Swords (Free Pack)\Buildings\Black Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6496 bytes
+- `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10177 bytes
+- `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9968 bytes
+- `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Castle.png` â€” 320 Ã— 256 px â€” 17136 bytes
+- `Tiny Swords (Free Pack)\Buildings\Blue Buildings\House1.png` â€” 128 Ã— 192 px â€” 5312 bytes
+- `Tiny Swords (Free Pack)\Buildings\Blue Buildings\House2.png` â€” 128 Ã— 192 px â€” 5938 bytes
+- `Tiny Swords (Free Pack)\Buildings\Blue Buildings\House3.png` â€” 128 Ã— 192 px â€” 4390 bytes
+- `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11326 bytes
+- `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6535 bytes
+- `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10144 bytes
+- `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9946 bytes
+- `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Castle.png` â€” 320 Ã— 256 px â€” 17023 bytes
+- `Tiny Swords (Free Pack)\Buildings\Purple Buildings\House1.png` â€” 128 Ã— 192 px â€” 5388 bytes
+- `Tiny Swords (Free Pack)\Buildings\Purple Buildings\House2.png` â€” 128 Ã— 192 px â€” 5943 bytes
+- `Tiny Swords (Free Pack)\Buildings\Purple Buildings\House3.png` â€” 128 Ã— 192 px â€” 4369 bytes
+- `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11273 bytes
+- `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6494 bytes
+- `Tiny Swords (Free Pack)\Buildings\Red Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10052 bytes
+- `Tiny Swords (Free Pack)\Buildings\Red Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9876 bytes
+- `Tiny Swords (Free Pack)\Buildings\Red Buildings\Castle.png` â€” 320 Ã— 256 px â€” 16914 bytes
+- `Tiny Swords (Free Pack)\Buildings\Red Buildings\House1.png` â€” 128 Ã— 192 px â€” 5307 bytes
+- `Tiny Swords (Free Pack)\Buildings\Red Buildings\House2.png` â€” 128 Ã— 192 px â€” 5956 bytes
+- `Tiny Swords (Free Pack)\Buildings\Red Buildings\House3.png` â€” 128 Ã— 192 px â€” 4429 bytes
+- `Tiny Swords (Free Pack)\Buildings\Red Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11058 bytes
+- `Tiny Swords (Free Pack)\Buildings\Red Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6464 bytes
+- `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10266 bytes
+- `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9970 bytes
+- `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Castle.png` â€” 320 Ã— 256 px â€” 17151 bytes
+- `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\House1.png` â€” 128 Ã— 192 px â€” 5349 bytes
+- `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\House2.png` â€” 128 Ã— 192 px â€” 5954 bytes
+- `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\House3.png` â€” 128 Ã— 192 px â€” 4461 bytes
+- `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11334 bytes
+- `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6581 bytes
+
+## C. Unidades â€” personagens, facÃ§Ãµes e animaÃ§Ãµes
+
+Warrior, Lancer, Archer, Monk e Pawn e cores/facÃ§Ãµes sÃ£o listados conforme diretÃ³rios e nomes. Unidades vermelhas sÃ£o candidatas a inimigos e unidades azuis a defesa somente onde a pasta da cor dÃ¡ evidÃªncia; conferir adequaÃ§Ã£o visual. AnimaÃ§Ãµes sÃ£o inferidas dos nomes dos arquivos.
+
+Arquivos catalogados nesta pasta: **230**.
+
+Principais folhas/candidatos por nome (resoluÃ§Ã£o):
+- `Tiny Swords (Free Pack)\Units\Black Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Monk\Idle.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Monk\Run.png` â€” 768 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px
+- `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px
+
+InventÃ¡rio completo:
+
+- `Tiny Swords (Free Pack)\Units\Black Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5067 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5370 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11952 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6037 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7215 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6669 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8632 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13249 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4757 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7403 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11092 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5139 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 7040 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5863 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7926 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11572 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6482 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5600 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7419 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8581 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7860 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7352 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9154 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7441 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7009 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6629 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8055 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4992 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5741 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8572 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7153 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7699 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7596 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6768 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8907 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6905 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8053 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6055 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8176 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 9015 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7359 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9593 bytes
+- `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9778 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5024 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5327 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11874 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6091 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7309 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6729 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8661 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13286 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4798 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7399 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11232 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5219 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 7004 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5941 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7940 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11616 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6531 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5590 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7441 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8571 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7913 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7365 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9187 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7396 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7043 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6656 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8057 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4997 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5742 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8508 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7175 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7702 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7610 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6780 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8918 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6879 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8064 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6078 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8169 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 8984 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7486 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9948 bytes
+- `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9809 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5045 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5334 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11960 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6053 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7289 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6735 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8653 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13247 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4780 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7364 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11182 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5194 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 6976 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5919 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7891 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11586 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6519 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5576 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7420 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8568 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7860 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7365 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9179 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7355 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7029 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6638 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8053 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4993 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5741 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8506 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7159 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7692 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7592 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6775 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8909 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6863 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8052 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6064 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8150 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 8972 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7440 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9829 bytes
+- `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9759 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5056 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5349 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11899 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6124 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7287 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6729 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8720 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13271 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4759 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7348 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11187 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5185 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 6997 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5916 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7931 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11554 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6533 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5616 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7419 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8566 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7861 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7367 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9176 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7358 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7031 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6641 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8055 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4995 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5742 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8501 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7160 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7697 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7574 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6775 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8907 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6866 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8054 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6055 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8133 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 8933 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7408 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9832 bytes
+- `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9802 bytes
+- `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Archer.aseprite` â€” 30224 bytes
+- `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Lancer.aseprite` â€” 94182 bytes
+- `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Monk.aseprite` â€” 40700 bytes
+- `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Pawn.aseprite` â€” 165731 bytes
+- `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Warrior.aseprite` â€” 52776 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5044 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5357 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11996 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6116 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7264 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6800 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8672 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13325 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4804 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7393 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11241 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5173 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 6944 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5906 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7956 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11570 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6535 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5583 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7439 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8597 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7877 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7366 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9187 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7373 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7037 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6652 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8056 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4996 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5744 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8508 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7177 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7698 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7605 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6778 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8915 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6876 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8060 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6080 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8127 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 8939 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7394 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9828 bytes
+- `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9805 bytes
+
+## D. Efeitos visuais e projÃ©teis
+
+Efeitos e possÃ­veis projÃ©teis seguem nomes/pastas; confirmar funÃ§Ã£o visualmente.
+
+Arquivos catalogados nesta pasta: **9**.
+
+Principais folhas/candidatos por nome (resoluÃ§Ã£o):
+- `Tiny Swords (Free Pack)\Particle FX\Explosion_01.png` â€” 1536 Ã— 192 px
+- `Tiny Swords (Free Pack)\Particle FX\Explosion_02.png` â€” 1920 Ã— 192 px
+- `Tiny Swords (Free Pack)\Particle FX\Fire_01.png` â€” 512 Ã— 64 px
+- `Tiny Swords (Free Pack)\Particle FX\Fire_02.png` â€” 640 Ã— 64 px
+- `Tiny Swords (Free Pack)\Particle FX\Fire_03.png` â€” 768 Ã— 64 px
+- `Tiny Swords (Free Pack)\Particle FX\Water Splash.png` â€” 1728 Ã— 192 px
+
+InventÃ¡rio completo:
+
+- `Tiny Swords (Free Pack)\Particle FX\Dust_01.png` â€” 512 Ã— 64 px â€” 2244 bytes
+- `Tiny Swords (Free Pack)\Particle FX\Dust_02.png` â€” 640 Ã— 64 px â€” 4814 bytes
+- `Tiny Swords (Free Pack)\Particle FX\Explosion_01.png` â€” 1536 Ã— 192 px â€” 5213 bytes
+- `Tiny Swords (Free Pack)\Particle FX\Explosion_02.png` â€” 1920 Ã— 192 px â€” 12578 bytes
+- `Tiny Swords (Free Pack)\Particle FX\Fire_01.png` â€” 512 Ã— 64 px â€” 1112 bytes
+- `Tiny Swords (Free Pack)\Particle FX\Fire_02.png` â€” 640 Ã— 64 px â€” 2229 bytes
+- `Tiny Swords (Free Pack)\Particle FX\Fire_03.png` â€” 768 Ã— 64 px â€” 3493 bytes
+- `Tiny Swords (Free Pack)\Particle FX\Particle FX.aseprite` â€” 27624 bytes
+- `Tiny Swords (Free Pack)\Particle FX\Water Splash.png` â€” 1728 Ã— 192 px â€” 7852 bytes
+
+## D. Interface â€” HUD
+
+Ãcones, botÃµes e componentes de HUD precisam ser identificados visualmente.
+
+Arquivos catalogados nesta pasta: **77**.
+
+InventÃ¡rio completo:
+
+- `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Banner\Banner.png` â€” 704 Ã— 512 px â€” 20704 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Banner\Slots.png` â€” 320 Ã— 320 px â€” 5287 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Black.png` â€” 960 Ã— 576 px â€” 50564 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Blue.png` â€” 960 Ã— 576 px â€” 50983 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Purple.png` â€” 960 Ã— 576 px â€” 50861 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Red.png` â€” 960 Ã— 576 px â€” 51161 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Yellow.png` â€” 960 Ã— 576 px â€” 51327 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Banners\Banner.png` â€” 448 Ã— 448 px â€” 13151 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Banners\Banner_Slots.png` â€” 192 Ã— 192 px â€” 4496 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\BigBar_Base.png` â€” 320 Ã— 64 px â€” 1794 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\BigBar_Fill.png` â€” 64 Ã— 64 px â€” 205 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\SmallBar_Base.png` â€” 320 Ã— 64 px â€” 639 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\SmallBar_Fill.png` â€” 64 Ã— 64 px â€” 127 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\BigBlueButton_Pressed.png` â€” 320 Ã— 320 px â€” 2323 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\BigBlueButton_Regular.png` â€” 320 Ã— 320 px â€” 2503 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\BigRedButton_Pressed.png` â€” 320 Ã— 320 px â€” 2312 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\BigRedButton_Regular.png` â€” 320 Ã— 320 px â€” 2456 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallBlueRoundButton_Pressed.png` â€” 128 Ã— 128 px â€” 1825 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallBlueRoundButton_Regular.png` â€” 128 Ã— 128 px â€” 2048 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallBlueSquareButton_Pressed.png` â€” 128 Ã— 128 px â€” 1297 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallBlueSquareButton_Regular.png` â€” 128 Ã— 128 px â€” 1419 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallRedRoundButton_Pressed.png` â€” 128 Ã— 128 px â€” 1806 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallRedRoundButton_Regular.png` â€” 128 Ã— 128 px â€” 2008 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallRedSquareButton_Pressed.png` â€” 128 Ã— 128 px â€” 1287 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallRedSquareButton_Regular.png` â€” 128 Ã— 128 px â€” 1398 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\TinyRoundBlueButton.png` â€” 64 Ã— 64 px â€” 1026 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\TinyRoundRedButton.png` â€” 64 Ã— 64 px â€” 1032 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\TinySquareBlueButton.png` â€” 64 Ã— 64 px â€” 685 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\TinySquareRedButton.png` â€” 64 Ã— 64 px â€” 678 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\Cursor_01.png` â€” 64 Ã— 64 px â€” 533 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\Cursor_02.png` â€” 64 Ã— 64 px â€” 581 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\Cursor_03.png` â€” 64 Ã— 64 px â€” 710 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\Cursor_04.png` â€” 128 Ã— 128 px â€” 894 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_01.png` â€” 256 Ã— 256 px â€” 6103 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_02.png` â€” 256 Ã— 256 px â€” 4990 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_03.png` â€” 256 Ã— 256 px â€” 5022 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_04.png` â€” 256 Ã— 256 px â€” 5267 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_05.png` â€” 256 Ã— 256 px â€” 4808 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_06.png` â€” 256 Ã— 256 px â€” 6054 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_07.png` â€” 256 Ã— 256 px â€” 4963 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_08.png` â€” 256 Ã— 256 px â€” 5022 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_09.png` â€” 256 Ã— 256 px â€” 5250 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_10.png` â€” 256 Ã— 256 px â€” 4807 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_11.png` â€” 256 Ã— 256 px â€” 6100 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_12.png` â€” 256 Ã— 256 px â€” 4996 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_13.png` â€” 256 Ã— 256 px â€” 5044 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_14.png` â€” 256 Ã— 256 px â€” 5285 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_15.png` â€” 256 Ã— 256 px â€” 4777 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_16.png` â€” 256 Ã— 256 px â€” 6075 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_17.png` â€” 256 Ã— 256 px â€” 4965 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_18.png` â€” 256 Ã— 256 px â€” 5023 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_19.png` â€” 256 Ã— 256 px â€” 5248 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_20.png` â€” 256 Ã— 256 px â€” 4773 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_21.png` â€” 256 Ã— 256 px â€” 6077 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_22.png` â€” 256 Ã— 256 px â€” 4959 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_23.png` â€” 256 Ã— 256 px â€” 5020 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_24.png` â€” 256 Ã— 256 px â€” 5250 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_25.png` â€” 256 Ã— 256 px â€” 4798 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_01.png` â€” 64 Ã— 64 px â€” 1314 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_02.png` â€” 64 Ã— 64 px â€” 1441 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_03.png` â€” 64 Ã— 64 px â€” 1387 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_04.png` â€” 64 Ã— 64 px â€” 1487 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_05.png` â€” 64 Ã— 64 px â€” 1267 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_06.png` â€” 64 Ã— 64 px â€” 1512 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_07.png` â€” 64 Ã— 64 px â€” 856 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_08.png` â€” 64 Ã— 64 px â€” 961 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_09.png` â€” 64 Ã— 64 px â€” 1136 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_10.png` â€” 64 Ã— 64 px â€” 1366 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_11.png` â€” 64 Ã— 64 px â€” 1188 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_12.png` â€” 64 Ã— 64 px â€” 1028 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Papers\RegularPaper.png` â€” 320 Ã— 320 px â€” 2659 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Papers\SpecialPaper.png` â€” 320 Ã— 320 px â€” 3855 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Ribbons\BigRibbons.png` â€” 448 Ã— 640 px â€” 34018 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Ribbons\SmallRibbons.png` â€” 320 Ã— 640 px â€” 11904 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Swords\Swords.png` â€” 448 Ã— 640 px â€” 20595 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Wood Table\WoodTable.png` â€” 448 Ã— 448 px â€” 12144 bytes
+- `Tiny Swords (Free Pack)\UI Elements\UI Elements\Wood Table\WoodTable_Slots.png` â€” 192 Ã— 192 px â€” 3595 bytes
+
+## Recursos ainda nÃ£o identificados
+
+Arquivos sem correspondÃªncia a uma das cinco pastas principais foram agrupados em Outros. A funÃ§Ã£o exata de tiles, bases de pedestais, projÃ©teis e componentes de HUD que nÃ£o esteja explÃ­cita no nome permanece pendente de inspeÃ§Ã£o visual.
+
+## InventÃ¡rio completo de PNG, Aseprite e ASE
+
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Black Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10170 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Black Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9915 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Black Buildings\Castle.png` â€” 320 Ã— 256 px â€” 17094 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Black Buildings\House1.png` â€” 128 Ã— 192 px â€” 5282 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Black Buildings\House2.png` â€” 128 Ã— 192 px â€” 5958 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Black Buildings\House3.png` â€” 128 Ã— 192 px â€” 4418 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Black Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11279 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Black Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6496 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10177 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9968 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Castle.png` â€” 320 Ã— 256 px â€” 17136 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Blue Buildings\House1.png` â€” 128 Ã— 192 px â€” 5312 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Blue Buildings\House2.png` â€” 128 Ã— 192 px â€” 5938 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Blue Buildings\House3.png` â€” 128 Ã— 192 px â€” 4390 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11326 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Blue Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6535 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10144 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9946 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Castle.png` â€” 320 Ã— 256 px â€” 17023 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Purple Buildings\House1.png` â€” 128 Ã— 192 px â€” 5388 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Purple Buildings\House2.png` â€” 128 Ã— 192 px â€” 5943 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Purple Buildings\House3.png` â€” 128 Ã— 192 px â€” 4369 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11273 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Purple Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6494 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Red Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10052 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Red Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9876 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Red Buildings\Castle.png` â€” 320 Ã— 256 px â€” 16914 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Red Buildings\House1.png` â€” 128 Ã— 192 px â€” 5307 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Red Buildings\House2.png` â€” 128 Ã— 192 px â€” 5956 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Red Buildings\House3.png` â€” 128 Ã— 192 px â€” 4429 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Red Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11058 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Red Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6464 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Archery.png` â€” 192 Ã— 256 px â€” 10266 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Barracks.png` â€” 192 Ã— 256 px â€” 9970 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Castle.png` â€” 320 Ã— 256 px â€” 17151 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\House1.png` â€” 128 Ã— 192 px â€” 5349 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\House2.png` â€” 128 Ã— 192 px â€” 5954 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\House3.png` â€” 128 Ã— 192 px â€” 4461 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Monastery.png` â€” 192 Ã— 320 px â€” 11334 bytes
+- **Buildings** `Tiny Swords (Free Pack)\Buildings\Yellow Buildings\Tower.png` â€” 128 Ã— 256 px â€” 6581 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Black Buildings\._Archery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Black Buildings\._Barracks.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Black Buildings\._Castle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Black Buildings\._House1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Black Buildings\._House2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Black Buildings\._House3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Black Buildings\._Monastery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Black Buildings\._Tower.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Blue Buildings\._Archery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Blue Buildings\._Barracks.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Blue Buildings\._Castle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Blue Buildings\._House1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Blue Buildings\._House2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Blue Buildings\._House3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Blue Buildings\._Monastery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Blue Buildings\._Tower.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Purple Buildings\._Archery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Purple Buildings\._Barracks.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Purple Buildings\._Castle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Purple Buildings\._House1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Purple Buildings\._House2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Purple Buildings\._House3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Purple Buildings\._Monastery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Purple Buildings\._Tower.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Red Buildings\._Archery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Red Buildings\._Barracks.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Red Buildings\._Castle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Red Buildings\._House1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Red Buildings\._House2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Red Buildings\._House3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Red Buildings\._Monastery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Red Buildings\._Tower.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Yellow Buildings\._Archery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Yellow Buildings\._Barracks.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Yellow Buildings\._Castle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Yellow Buildings\._House1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Yellow Buildings\._House2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Yellow Buildings\._House3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Yellow Buildings\._Monastery.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Buildings\Yellow Buildings\._Tower.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Particle FX\._Dust_01.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Particle FX\._Dust_02.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Particle FX\._Explosion_01.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Particle FX\._Explosion_02.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Particle FX\._Fire_01.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Particle FX\._Fire_02.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Particle FX\._Fire_03.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Particle FX\._Particle FX.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Particle FX\._Water Splash.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\._Bushe1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\._Bushe2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\._Bushe3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\._Bushe4.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\._Bushes.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\._Clouds.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\._Clouds_01.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\._Clouds_02.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\._Clouds_03.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\._Clouds_04.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\._Clouds_05.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\._Clouds_06.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\._Clouds_07.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\._Clouds_08.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\._Water Rocks_01.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\._Water Rocks_01.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\._Water Rocks_02.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\._Water Rocks_02.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\._Water Rocks_03.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\._Water Rocks_03.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\._Water Rocks_04.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\._Water Rocks_04.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\._Rock1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\._Rock2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\._Rock3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\._Rock4.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rubber Duck\._Rubber Duck.aseprite` â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Decorations\Rubber Duck\._Rubber duck.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Resource\._Gold Resource.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Resource\._Gold_Resource.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Resource\._Gold_Resource_Highlight.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 1_Highlight.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 2_Highlight.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 3_Highlight.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 4.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 4_Highlight.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 5.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 5_Highlight.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 6.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stone 6_Highlight.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\._Gold Stones.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Meat\Meat Resource\._Meat Resource.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\._Sheep.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\._Sheep_Grass.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\._Sheep_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\._Sheep_Move.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Tools\._Tool_01.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Tools\._Tool_02.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Tools\._Tool_03.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Tools\._Tool_04.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\._Stump 1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\._Stump 2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\._Stump 3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\._Stump 4.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\._Tree1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\._Tree2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\._Tree3.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\._Tree4.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\._Trees.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Resources\Wood\Wood Resource\._Wood Resource.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Tileset\._Shadow.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Tileset\._Tilemap_color1.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Tileset\._Tilemap_color2.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Tileset\._Tilemap_color3.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Tileset\._Tilemap_color4.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Tileset\._Tilemap_color5.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Tileset\._Water Background color.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Tileset\._Water Foam.aseprite` â€” 319 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Terrain\Tileset\._Water Foam.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Banner\._Banner.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Banner\._Slots.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\._Ribbon_Black.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\._Ribbon_Blue.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\._Ribbon_Purple.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\._Ribbon_Red.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\._Ribbon_Yellow.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Banners\._Banner.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Banners\._Banner_Slots.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\._BigBar_Base.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\._BigBar_Fill.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\._SmallBar_Base.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\._SmallBar_Fill.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._BigBlueButton_Pressed.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._BigBlueButton_Regular.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._BigRedButton_Pressed.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._BigRedButton_Regular.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._SmallBlueRoundButton_Pressed.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._SmallBlueRoundButton_Regular.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._SmallBlueSquareButton_Pressed.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._SmallBlueSquareButton_Regular.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._SmallRedRoundButton_Pressed.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._SmallRedRoundButton_Regular.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._SmallRedSquareButton_Pressed.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._SmallRedSquareButton_Regular.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._TinyRoundBlueButton.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._TinyRoundRedButton.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._TinySquareBlueButton.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\._TinySquareRedButton.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\._Cursor_01.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\._Cursor_02.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\._Cursor_03.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\._Cursor_04.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_01.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_02.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_03.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_04.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_05.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_06.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_07.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_08.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_09.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_10.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_11.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_12.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_13.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_14.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_15.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_16.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_17.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_18.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_19.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_20.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_21.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_22.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_23.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_24.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\._Avatars_25.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_01.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_02.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_03.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_04.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_05.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_06.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_07.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_08.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_09.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_10.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_11.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\._Icon_12.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Papers\._RegularPaper.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Papers\._SpecialPaper.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Ribbons\._BigRibbons.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Ribbons\._SmallRibbons.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Swords\._Swords.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Wood Table\._WoodTable.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\UI Elements\UI Elements\Wood Table\._WoodTable_Slots.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Archer\._Archer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Archer\._Archer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Archer\._Archer_Shoot.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Archer\._Arrow.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_Down_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_Down_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_DownRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_DownRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_Right_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_Right_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_Up_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_Up_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_UpRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Lancer\._Lancer_UpRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Monk\._Heal.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Monk\._Heal_Effect.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Monk\._Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Monk\._Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Idle Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Idle Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Idle Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Idle Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Idle Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Idle Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Idle Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Interact Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Interact Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Interact Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Interact Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Run Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Run Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Run Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Run Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Run Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Run Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Run Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Pawn\._Pawn_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Warrior\._Warrior_Attack1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Warrior\._Warrior_Attack2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Warrior\._Warrior_Guard.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Warrior\._Warrior_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Black Units\Warrior\._Warrior_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Archer\._Archer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Archer\._Archer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Archer\._Archer_Shoot.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Archer\._Arrow.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_Down_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_Down_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_DownRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_DownRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_Right_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_Right_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_Up_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_Up_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_UpRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Lancer\._Lancer_UpRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Monk\._Heal.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Monk\._Heal_Effect.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Monk\._Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Monk\._Run.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Idle Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Idle Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Idle Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Idle Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Idle Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Idle Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Idle Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Interact Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Interact Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Interact Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Interact Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Run Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Run Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Run Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Run Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Run Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Run Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Run Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Pawn\._Pawn_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Warrior\._Warrior_Attack1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Warrior\._Warrior_Attack2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Warrior\._Warrior_Guard.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Warrior\._Warrior_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Blue Units\Warrior\._Warrior_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Archer\._Archer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Archer\._Archer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Archer\._Archer_Shoot.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Archer\._Arrow.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_Down_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_Down_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_DownRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_DownRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_Right_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_Right_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_Up_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_Up_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_UpRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Lancer\._Lancer_UpRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Monk\._Heal.png` â€” PNG invÃ¡lido/incompleto â€” 276 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Monk\._Heal_Effect.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Monk\._Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Monk\._Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Idle Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Idle Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Idle Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Idle Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Idle Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Idle Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Idle Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Interact Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Interact Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Interact Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Interact Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Run Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Run Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Run Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Run Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Run Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Run Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Run Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Pawn\._Pawn_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Warrior\._Warrior_Attack1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Warrior\._Warrior_Attack2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Warrior\._Warrior_Guard.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Warrior\._Warrior_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Purple Units\Warrior\._Warrior_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Archer\._Archer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Archer\._Archer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Archer\._Archer_Shoot.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Archer\._Arrow.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_Down_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_Down_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_DownRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_DownRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_Right_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_Right_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_Up_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_Up_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_UpRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Lancer\._Lancer_UpRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Monk\._Heal.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Monk\._Heal_Effect.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Monk\._Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Monk\._Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Idle Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Idle Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Idle Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Idle Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Idle Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Idle Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Idle Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Interact Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Interact Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Interact Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Interact Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Run Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Run Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Run Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Run Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Run Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Run Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Run Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Pawn\._Pawn_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Warrior\._Warrior_Attack1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Warrior\._Warrior_Attack2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Warrior\._Warrior_Guard.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Warrior\._Warrior_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Red Units\Warrior\._Warrior_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\._Archer.aseprite` â€” 319 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\._Lancer.aseprite` â€” 319 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\._Monk.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\._Pawn.aseprite` â€” 219 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\._Warrior.aseprite` â€” 319 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Archer\._Archer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Archer\._Archer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Archer\._Archer_Shoot.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Archer\._Arrow.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_Down_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_Down_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_DownRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_DownRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_Right_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_Right_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_Up_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_Up_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_UpRight_Attack.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\._Lancer_UpRight_Defence.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Monk\._Heal.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Monk\._Heal_Effect.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Monk\._Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Monk\._Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Idle Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Idle Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Idle Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Idle Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Idle Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Idle Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Idle Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Interact Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Interact Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Interact Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Interact Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Run Axe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Run Gold.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Run Hammer.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Run Knife.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Run Meat.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Run Pickaxe.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Run Wood.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\._Pawn_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\._Warrior_Attack1.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\._Warrior_Attack2.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\._Warrior_Guard.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\._Warrior_Idle.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Outros** `__MACOSX\Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\._Warrior_Run.png` â€” PNG invÃ¡lido/incompleto â€” 163 bytes
+- **Particle FX** `Tiny Swords (Free Pack)\Particle FX\Dust_01.png` â€” 512 Ã— 64 px â€” 2244 bytes
+- **Particle FX** `Tiny Swords (Free Pack)\Particle FX\Dust_02.png` â€” 640 Ã— 64 px â€” 4814 bytes
+- **Particle FX** `Tiny Swords (Free Pack)\Particle FX\Explosion_01.png` â€” 1536 Ã— 192 px â€” 5213 bytes
+- **Particle FX** `Tiny Swords (Free Pack)\Particle FX\Explosion_02.png` â€” 1920 Ã— 192 px â€” 12578 bytes
+- **Particle FX** `Tiny Swords (Free Pack)\Particle FX\Fire_01.png` â€” 512 Ã— 64 px â€” 1112 bytes
+- **Particle FX** `Tiny Swords (Free Pack)\Particle FX\Fire_02.png` â€” 640 Ã— 64 px â€” 2229 bytes
+- **Particle FX** `Tiny Swords (Free Pack)\Particle FX\Fire_03.png` â€” 768 Ã— 64 px â€” 3493 bytes
+- **Particle FX** `Tiny Swords (Free Pack)\Particle FX\Particle FX.aseprite` â€” 27624 bytes
+- **Particle FX** `Tiny Swords (Free Pack)\Particle FX\Water Splash.png` â€” 1728 Ã— 192 px â€” 7852 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushe1.png` â€” 1024 Ã— 128 px â€” 3967 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushe2.png` â€” 1024 Ã— 128 px â€” 2815 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushe3.png` â€” 1024 Ã— 128 px â€” 7879 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushe4.png` â€” 1024 Ã— 128 px â€” 3860 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Bushes\Bushes.aseprite` â€” 29993 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds.aseprite` â€” 14097 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_01.png` â€” 576 Ã— 256 px â€” 4611 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_02.png` â€” 576 Ã— 256 px â€” 3086 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_03.png` â€” 576 Ã— 256 px â€” 2195 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_04.png` â€” 576 Ã— 256 px â€” 1510 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_05.png` â€” 576 Ã— 256 px â€” 4046 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_06.png` â€” 576 Ã— 256 px â€” 2973 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_07.png` â€” 576 Ã— 256 px â€” 2207 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Clouds\Clouds_08.png` â€” 576 Ã— 256 px â€” 1479 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_01.aseprite` â€” 20506 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_01.png` â€” 1024 Ã— 64 px â€” 3518 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_02.aseprite` â€” 20506 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_02.png` â€” 1024 Ã— 64 px â€” 4906 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_03.aseprite` â€” 20506 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_03.png` â€” 1024 Ã— 64 px â€” 3817 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_04.aseprite` â€” 20506 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks in the Water\Water Rocks_04.png` â€” 1024 Ã— 64 px â€” 5881 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\Rock1.png` â€” 64 Ã— 64 px â€” 577 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\Rock2.png` â€” 64 Ã— 64 px â€” 805 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\Rock3.png` â€” 64 Ã— 64 px â€” 606 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rocks\Rock4.png` â€” 64 Ã— 64 px â€” 900 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rubber Duck\Rubber Duck.aseprite` â€” 1231 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Decorations\Rubber Duck\Rubber duck.png` â€” 96 Ã— 32 px â€” 1090 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Resource\Gold Resource.aseprite` â€” 2439 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Resource\Gold_Resource.png` â€” 128 Ã— 128 px â€” 682 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Resource\Gold_Resource_Highlight.png` â€” 768 Ã— 128 px â€” 1907 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 1.png` â€” 128 Ã— 128 px â€” 802 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 1_Highlight.png` â€” 768 Ã— 128 px â€” 2150 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 2.png` â€” 128 Ã— 128 px â€” 797 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 2_Highlight.png` â€” 768 Ã— 128 px â€” 2117 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 3.png` â€” 128 Ã— 128 px â€” 1275 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 3_Highlight.png` â€” 768 Ã— 128 px â€” 3604 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 4.png` â€” 128 Ã— 128 px â€” 1364 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 4_Highlight.png` â€” 768 Ã— 128 px â€” 3897 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 5.png` â€” 128 Ã— 128 px â€” 2099 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 5_Highlight.png` â€” 768 Ã— 128 px â€” 6192 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 6.png` â€” 128 Ã— 128 px â€” 2146 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stone 6_Highlight.png` â€” 768 Ã— 128 px â€” 5802 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Gold\Gold Stones\Gold Stones.aseprite` â€” 35957 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Meat Resource\Meat Resource.png` â€” 64 Ã— 64 px â€” 1118 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\Sheep.aseprite` â€” 17812 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\Sheep_Grass.png` â€” 1536 Ã— 128 px â€” 4961 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\Sheep_Idle.png` â€” 768 Ã— 128 px â€” 2813 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Meat\Sheep\Sheep_Move.png` â€” 512 Ã— 128 px â€” 3131 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Tools\Tool_01.png` â€” 64 Ã— 64 px â€” 636 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Tools\Tool_02.png` â€” 64 Ã— 64 px â€” 607 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Tools\Tool_03.png` â€” 64 Ã— 64 px â€” 449 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Tools\Tool_04.png` â€” 64 Ã— 64 px â€” 543 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Stump 1.png` â€” 192 Ã— 256 px â€” 1233 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Stump 2.png` â€” 192 Ã— 256 px â€” 1133 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Stump 3.png` â€” 192 Ã— 256 px â€” 914 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Stump 4.png` â€” 192 Ã— 256 px â€” 810 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Tree1.png` â€” 1536 Ã— 256 px â€” 16015 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Tree2.png` â€” 1536 Ã— 256 px â€” 17892 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Tree3.png` â€” 1536 Ã— 192 px â€” 14564 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Tree4.png` â€” 1536 Ã— 192 px â€” 10700 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Trees\Trees.aseprite` â€” 82301 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Resources\Wood\Wood Resource\Wood Resource.png` â€” 64 Ã— 64 px â€” 813 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Tileset\Shadow.png` â€” 192 Ã— 192 px â€” 995 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color1.png` â€” 576 Ã— 384 px â€” 40222 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color2.png` â€” 576 Ã— 384 px â€” 40334 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color3.png` â€” 576 Ã— 384 px â€” 40184 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color4.png` â€” 576 Ã— 384 px â€” 40211 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Tileset\Tilemap_color5.png` â€” 576 Ã— 384 px â€” 40342 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Tileset\Water Background color.png` â€” 64 Ã— 64 px â€” 222 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Tileset\Water Foam.aseprite` â€” 175276 bytes
+- **Terrain** `Tiny Swords (Free Pack)\Terrain\Tileset\Water Foam.png` â€” 3072 Ã— 192 px â€” 10835 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Banner\Banner.png` â€” 704 Ã— 512 px â€” 20704 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Banner\Slots.png` â€” 320 Ã— 320 px â€” 5287 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Black.png` â€” 960 Ã— 576 px â€” 50564 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Blue.png` â€” 960 Ã— 576 px â€” 50983 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Purple.png` â€” 960 Ã— 576 px â€” 50861 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Red.png` â€” 960 Ã— 576 px â€” 51161 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Banners from the store page\Ribbons\Ribbon_Yellow.png` â€” 960 Ã— 576 px â€” 51327 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Banners\Banner.png` â€” 448 Ã— 448 px â€” 13151 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Banners\Banner_Slots.png` â€” 192 Ã— 192 px â€” 4496 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\BigBar_Base.png` â€” 320 Ã— 64 px â€” 1794 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\BigBar_Fill.png` â€” 64 Ã— 64 px â€” 205 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\SmallBar_Base.png` â€” 320 Ã— 64 px â€” 639 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Bars\SmallBar_Fill.png` â€” 64 Ã— 64 px â€” 127 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\BigBlueButton_Pressed.png` â€” 320 Ã— 320 px â€” 2323 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\BigBlueButton_Regular.png` â€” 320 Ã— 320 px â€” 2503 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\BigRedButton_Pressed.png` â€” 320 Ã— 320 px â€” 2312 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\BigRedButton_Regular.png` â€” 320 Ã— 320 px â€” 2456 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallBlueRoundButton_Pressed.png` â€” 128 Ã— 128 px â€” 1825 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallBlueRoundButton_Regular.png` â€” 128 Ã— 128 px â€” 2048 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallBlueSquareButton_Pressed.png` â€” 128 Ã— 128 px â€” 1297 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallBlueSquareButton_Regular.png` â€” 128 Ã— 128 px â€” 1419 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallRedRoundButton_Pressed.png` â€” 128 Ã— 128 px â€” 1806 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallRedRoundButton_Regular.png` â€” 128 Ã— 128 px â€” 2008 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallRedSquareButton_Pressed.png` â€” 128 Ã— 128 px â€” 1287 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\SmallRedSquareButton_Regular.png` â€” 128 Ã— 128 px â€” 1398 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\TinyRoundBlueButton.png` â€” 64 Ã— 64 px â€” 1026 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\TinyRoundRedButton.png` â€” 64 Ã— 64 px â€” 1032 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\TinySquareBlueButton.png` â€” 64 Ã— 64 px â€” 685 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Buttons\TinySquareRedButton.png` â€” 64 Ã— 64 px â€” 678 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\Cursor_01.png` â€” 64 Ã— 64 px â€” 533 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\Cursor_02.png` â€” 64 Ã— 64 px â€” 581 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\Cursor_03.png` â€” 64 Ã— 64 px â€” 710 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Cursors\Cursor_04.png` â€” 128 Ã— 128 px â€” 894 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_01.png` â€” 256 Ã— 256 px â€” 6103 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_02.png` â€” 256 Ã— 256 px â€” 4990 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_03.png` â€” 256 Ã— 256 px â€” 5022 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_04.png` â€” 256 Ã— 256 px â€” 5267 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_05.png` â€” 256 Ã— 256 px â€” 4808 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_06.png` â€” 256 Ã— 256 px â€” 6054 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_07.png` â€” 256 Ã— 256 px â€” 4963 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_08.png` â€” 256 Ã— 256 px â€” 5022 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_09.png` â€” 256 Ã— 256 px â€” 5250 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_10.png` â€” 256 Ã— 256 px â€” 4807 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_11.png` â€” 256 Ã— 256 px â€” 6100 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_12.png` â€” 256 Ã— 256 px â€” 4996 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_13.png` â€” 256 Ã— 256 px â€” 5044 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_14.png` â€” 256 Ã— 256 px â€” 5285 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_15.png` â€” 256 Ã— 256 px â€” 4777 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_16.png` â€” 256 Ã— 256 px â€” 6075 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_17.png` â€” 256 Ã— 256 px â€” 4965 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_18.png` â€” 256 Ã— 256 px â€” 5023 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_19.png` â€” 256 Ã— 256 px â€” 5248 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_20.png` â€” 256 Ã— 256 px â€” 4773 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_21.png` â€” 256 Ã— 256 px â€” 6077 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_22.png` â€” 256 Ã— 256 px â€” 4959 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_23.png` â€” 256 Ã— 256 px â€” 5020 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_24.png` â€” 256 Ã— 256 px â€” 5250 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Human Avatars\Avatars_25.png` â€” 256 Ã— 256 px â€” 4798 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_01.png` â€” 64 Ã— 64 px â€” 1314 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_02.png` â€” 64 Ã— 64 px â€” 1441 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_03.png` â€” 64 Ã— 64 px â€” 1387 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_04.png` â€” 64 Ã— 64 px â€” 1487 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_05.png` â€” 64 Ã— 64 px â€” 1267 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_06.png` â€” 64 Ã— 64 px â€” 1512 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_07.png` â€” 64 Ã— 64 px â€” 856 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_08.png` â€” 64 Ã— 64 px â€” 961 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_09.png` â€” 64 Ã— 64 px â€” 1136 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_10.png` â€” 64 Ã— 64 px â€” 1366 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_11.png` â€” 64 Ã— 64 px â€” 1188 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Icons\Icon_12.png` â€” 64 Ã— 64 px â€” 1028 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Papers\RegularPaper.png` â€” 320 Ã— 320 px â€” 2659 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Papers\SpecialPaper.png` â€” 320 Ã— 320 px â€” 3855 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Ribbons\BigRibbons.png` â€” 448 Ã— 640 px â€” 34018 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Ribbons\SmallRibbons.png` â€” 320 Ã— 640 px â€” 11904 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Swords\Swords.png` â€” 448 Ã— 640 px â€” 20595 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Wood Table\WoodTable.png` â€” 448 Ã— 448 px â€” 12144 bytes
+- **UI Elements** `Tiny Swords (Free Pack)\UI Elements\UI Elements\Wood Table\WoodTable_Slots.png` â€” 192 Ã— 192 px â€” 3595 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5067 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5370 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11952 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6037 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7215 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6669 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8632 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13249 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4757 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7403 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11092 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5139 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 7040 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5863 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7926 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11572 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6482 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5600 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7419 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8581 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7860 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7352 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9154 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7441 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7009 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6629 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8055 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4992 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5741 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8572 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7153 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7699 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7596 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6768 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8907 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6905 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8053 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6055 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8176 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 9015 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7359 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9593 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Black Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9778 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5024 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5327 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11874 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6091 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7309 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6729 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8661 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13286 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4798 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7399 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11232 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5219 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 7004 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5941 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7940 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11616 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6531 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5590 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7441 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8571 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7913 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7365 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9187 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7396 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7043 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6656 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8057 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4997 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5742 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8508 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7175 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7702 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7610 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6780 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8918 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6879 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8064 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6078 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8169 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 8984 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7486 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9948 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Blue Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9809 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5045 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5334 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11960 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6053 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7289 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6735 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8653 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13247 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4780 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7364 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11182 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5194 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 6976 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5919 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7891 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11586 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6519 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5576 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7420 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8568 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7860 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7365 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9179 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7355 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7029 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6638 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8053 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4993 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5741 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8506 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7159 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7692 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7592 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6775 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8909 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6863 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8052 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6064 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8150 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 8972 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7440 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9829 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Purple Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9759 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5056 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5349 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11899 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6124 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7287 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6729 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8720 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13271 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4759 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7348 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11187 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5185 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 6997 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5916 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7931 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11554 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6533 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5616 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7419 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8566 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7861 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7367 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9176 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7358 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7031 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6641 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8055 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4995 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5742 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8501 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7160 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7697 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7574 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6775 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8907 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6866 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8054 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6055 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8133 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 8933 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7408 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9832 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Red Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9802 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Archer.aseprite` â€” 30224 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Lancer.aseprite` â€” 94182 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Monk.aseprite` â€” 40700 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Pawn.aseprite` â€” 165731 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Units (aseprite in Blue only)\Warrior.aseprite` â€” 52776 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Archer\Archer_Idle.png` â€” 1152 Ã— 192 px â€” 5044 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Archer\Archer_Run.png` â€” 768 Ã— 192 px â€” 5357 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Archer\Archer_Shoot.png` â€” 1536 Ã— 192 px â€” 11996 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Archer\Arrow.png` â€” 64 Ã— 64 px â€” 416 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Down_Attack.png` â€” 960 Ã— 320 px â€” 6116 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Down_Defence.png` â€” 1920 Ã— 320 px â€” 7264 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_DownRight_Attack.png` â€” 960 Ã— 320 px â€” 6800 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_DownRight_Defence.png` â€” 1920 Ã— 320 px â€” 8672 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Idle.png` â€” 3840 Ã— 320 px â€” 13325 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Right_Attack.png` â€” 960 Ã— 320 px â€” 4804 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Right_Defence.png` â€” 1920 Ã— 320 px â€” 7393 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Run.png` â€” 1920 Ã— 320 px â€” 11241 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Up_Attack.png` â€” 960 Ã— 320 px â€” 5173 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_Up_Defence.png` â€” 1920 Ã— 320 px â€” 6944 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_UpRight_Attack.png` â€” 960 Ã— 320 px â€” 5906 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Lancer\Lancer_UpRight_Defence.png` â€” 1920 Ã— 320 px â€” 7956 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Monk\Heal.png` â€” 2112 Ã— 192 px â€” 11570 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Monk\Heal_Effect.png` â€” 2112 Ã— 192 px â€” 9658 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Monk\Idle.png` â€” 1152 Ã— 192 px â€” 6535 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Monk\Run.png` â€” 768 Ã— 192 px â€” 5583 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Axe.png` â€” 1536 Ã— 192 px â€” 7439 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Gold.png` â€” 1536 Ã— 192 px â€” 8597 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Hammer.png` â€” 1536 Ã— 192 px â€” 7877 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Knife.png` â€” 1536 Ã— 192 px â€” 7366 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Meat.png` â€” 1536 Ã— 192 px â€” 9187 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Pickaxe.png` â€” 1536 Ã— 192 px â€” 7373 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle Wood.png` â€” 1536 Ã— 192 px â€” 7037 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Idle.png` â€” 1536 Ã— 192 px â€” 6652 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Interact Axe.png` â€” 1152 Ã— 192 px â€” 8056 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Interact Hammer.png` â€” 576 Ã— 192 px â€” 4996 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Interact Knife.png` â€” 768 Ã— 192 px â€” 5744 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Interact Pickaxe.png` â€” 1152 Ã— 192 px â€” 8508 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Axe.png` â€” 1152 Ã— 192 px â€” 7177 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Gold.png` â€” 1152 Ã— 192 px â€” 7698 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Hammer.png` â€” 1152 Ã— 192 px â€” 7605 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Knife.png` â€” 1152 Ã— 192 px â€” 6778 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Meat.png` â€” 1152 Ã— 192 px â€” 8915 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Pickaxe.png` â€” 1152 Ã— 192 px â€” 6876 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run Wood.png` â€” 1152 Ã— 192 px â€” 8060 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Pawn\Pawn_Run.png` â€” 1152 Ã— 192 px â€” 6080 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Attack1.png` â€” 768 Ã— 192 px â€” 8127 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Attack2.png` â€” 768 Ã— 192 px â€” 8939 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Guard.png` â€” 1152 Ã— 192 px â€” 7394 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Idle.png` â€” 1536 Ã— 192 px â€” 9828 bytes
+- **Units** `Tiny Swords (Free Pack)\Units\Yellow Units\Warrior\Warrior_Run.png` â€” 1152 Ã— 192 px â€” 9805 bytes

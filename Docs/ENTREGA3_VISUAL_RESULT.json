@@ -1,0 +1,33 @@
+{
+  "assets": [
+    "/Game/Art/TinySwords/Units/Blue/Archer/T_Arrow_Blue.T_Arrow_Blue",
+    "/Game/Art/TinySwords/Units/Blue/Archer/SPR_Arrow_Blue.SPR_Arrow_Blue",
+    "/Game/Art/TinySwords/Units/Blue/Archer/FB_Archer_Blue_Shoot.FB_Archer_Blue_Shoot",
+    "/Game/Art/TinySwords/Effects/T_BuildDust.T_BuildDust",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_00.SPR_BuildDust_00",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_01.SPR_BuildDust_01",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_02.SPR_BuildDust_02",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_03.SPR_BuildDust_03",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_04.SPR_BuildDust_04",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_05.SPR_BuildDust_05",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_06.SPR_BuildDust_06",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_BuildDust_07.SPR_BuildDust_07",
+    "/Game/Art/TinySwords/Effects/FB_BuildDust.FB_BuildDust",
+    "/Game/Art/TinySwords/Effects/T_ArrowHit.T_ArrowHit",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_00.SPR_ArrowHit_00",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_01.SPR_ArrowHit_01",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_02.SPR_ArrowHit_02",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_03.SPR_ArrowHit_03",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_04.SPR_ArrowHit_04",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_05.SPR_ArrowHit_05",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_06.SPR_ArrowHit_06",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_07.SPR_ArrowHit_07",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_08.SPR_ArrowHit_08",
+    "/Game/Art/TinySwords/Effects/Sprites/SPR_ArrowHit_09.SPR_ArrowHit_09",
+    "/Game/Art/TinySwords/Effects/FB_ArrowHit.FB_ArrowHit"
+  ],
+  "errors": [],
+  "pending": [
+    "Random nos cues ArrowShoot, ArrowHit e EnemyDeath: ligacao manual necessaria; os cues iniciais usam a primeira variante."
+  ]
+}

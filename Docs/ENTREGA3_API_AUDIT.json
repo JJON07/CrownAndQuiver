@@ -1,0 +1,1310 @@
+{
+  "apis": {
+    "SoundCue": {
+      "available": true,
+      "dir": [
+        "__class__",
+        "__delattr__",
+        "__dir__",
+        "__doc__",
+        "__eq__",
+        "__format__",
+        "__ge__",
+        "__getattribute__",
+        "__gt__",
+        "__hash__",
+        "__init__",
+        "__init_subclass__",
+        "__le__",
+        "__lt__",
+        "__ne__",
+        "__new__",
+        "__reduce__",
+        "__reduce_ex__",
+        "__repr__",
+        "__setattr__",
+        "__sizeof__",
+        "__str__",
+        "__subclasshook__",
+        "_post_init",
+        "_wrapper_meta_data",
+        "bus_sends",
+        "bypass_volume_scale_for_priority",
+        "call_method",
+        "cast",
+        "concurrency_overrides",
+        "concurrency_set",
+        "duration",
+        "enable_bus_sends",
+        "get_class",
+        "get_default_object",
+        "get_editor_property",
+        "get_fname",
+        "get_full_name",
+        "get_name",
+        "get_outer",
+        "get_outermost",
+        "get_path_name",
+        "get_typed_outer",
+        "get_world",
+        "max_distance",
+        "modify",
+        "override_concurrency",
+        "pitch_multiplier",
+        "pre_effect_bus_sends",
+        "priority",
+        "rename",
+        "set_editor_properties",
+        "set_editor_property",
+        "sound_submix_object",
+        "sound_submix_sends",
+        "source_effect_chain",
+        "static_class",
+        "total_samples",
+        "virtualization_mode",
+        "volume_multiplier"
+      ],
+      "probe": {}
+    },
+    "SoundNodeWavePlayer": {
+      "available": false
+    },
+    "SoundNodeRandom": {
+      "available": false
+    },
+    "SoundNodeModulator": {
+      "available": false
+    },
+    "SoundClass": {
+      "available": true,
+      "dir": [
+        "__class__",
+        "__delattr__",
+        "__dir__",
+        "__doc__",
+        "__eq__",
+        "__format__",
+        "__ge__",
+        "__getattribute__",
+        "__gt__",
+        "__hash__",
+        "__init__",
+        "__init_subclass__",
+        "__le__",
+        "__lt__",
+        "__ne__",
+        "__new__",
+        "__reduce__",
+        "__reduce_ex__",
+        "__repr__",
+        "__setattr__",
+        "__sizeof__",
+        "__str__",
+        "__subclasshook__",
+        "_post_init",
+        "_wrapper_meta_data",
+        "call_method",
+        "cast",
+        "child_classes",
+        "get_class",
+        "get_default_object",
+        "get_editor_property",
+        "get_fname",
+        "get_full_name",
+        "get_name",
+        "get_outer",
+        "get_outermost",
+        "get_path_name",
+        "get_typed_outer",
+        "get_world",
+        "modify",
+        "parent_class",
+        "passive_sound_mix_modifiers",
+        "properties",
+        "rename",
+        "set_editor_properties",
+        "set_editor_property",
+        "static_class"
+      ],
+      "probe": {
+        "properties": "<Struct 'SoundClassProperties' (0x000001DDCA088750) {volume: 1.000000, pitch: 1.000000, low_pass_filter_frequency: 20000.000000, attenuation_distance_scale: 1.000000, lfe_bleed: 0.500000, voice_center_channel_volume: 0.000000, radio_filter_volume: 0.000000, radio_filter_volume_threshold: 0.000000, apply_effects: False, always_play: False, is_ui_sound: False, is_music: False, center_channel_only: False, apply_ambient_volumes: False, reverb: True, default2d_reverb_send_amount: 0.000000, modulation_settings: {volume_modulation_destination: {value: 0.000000, modulator: None}, pitch_modulation_destination: {value: 0.000000, modulator: None}, highpass_modulation_destination: {value: 20.000000, modulator: None}, lowpass_modulation_destination: {value: 20000.000000, modulator: None}}, output_target: Speaker, loading_behavior: Inherited, default_submix: None}>"
+      }
+    },
+    "SoundMix": {
+      "available": true,
+      "dir": [
+        "__class__",
+        "__delattr__",
+        "__dir__",
+        "__doc__",
+        "__eq__",
+        "__format__",
+        "__ge__",
+        "__getattribute__",
+        "__gt__",
+        "__hash__",
+        "__init__",
+        "__init_subclass__",
+        "__le__",
+        "__lt__",
+        "__ne__",
+        "__new__",
+        "__reduce__",
+        "__reduce_ex__",
+        "__repr__",
+        "__setattr__",
+        "__sizeof__",
+        "__str__",
+        "__subclasshook__",
+        "_post_init",
+        "_wrapper_meta_data",
+        "call_method",
+        "cast",
+        "get_class",
+        "get_default_object",
+        "get_editor_property",
+        "get_fname",
+        "get_full_name",
+        "get_name",
+        "get_outer",
+        "get_outermost",
+        "get_path_name",
+        "get_typed_outer",
+        "get_world",
+        "modify",
+        "rename",
+        "set_editor_properties",
+        "set_editor_property",
+        "sound_class_effects",
+        "static_class"
+      ],
+      "probe": {
+        "sound_class_effects": "[]"
+      }
+    },
+    "PaperSprite": {
+      "available": true,
+      "dir": [
+        "__class__",
+        "__delattr__",
+        "__dir__",
+        "__doc__",
+        "__eq__",
+        "__format__",
+        "__ge__",
+        "__getattribute__",
+        "__gt__",
+        "__hash__",
+        "__init__",
+        "__init_subclass__",
+        "__le__",
+        "__lt__",
+        "__ne__",
+        "__new__",
+        "__reduce__",
+        "__reduce_ex__",
+        "__repr__",
+        "__setattr__",
+        "__sizeof__",
+        "__str__",
+        "__subclasshook__",
+        "_post_init",
+        "_wrapper_meta_data",
+        "alternate_material",
+        "call_method",
+        "cast",
+        "default_material",
+        "get_class",
+        "get_default_object",
+        "get_editor_property",
+        "get_fname",
+        "get_full_name",
+        "get_name",
+        "get_outer",
+        "get_outermost",
+        "get_path_name",
+        "get_typed_outer",
+        "get_world",
+        "modify",
+        "rename",
+        "set_editor_properties",
+        "set_editor_property",
+        "static_class"
+      ],
+      "probe": {
+        "source_texture": "None",
+        "source_uv": "<Struct 'Vector2D' (0x000001DDCCB0A05C) {x: 0.000000, y: 0.000000}>",
+        "source_dimension": "<Struct 'Vector2D' (0x000001DDCCB0A064) {x: 0.000000, y: 0.000000}>"
+      }
+    },
+    "PaperFlipbook": {
+      "available": true,
+      "dir": [
+        "__class__",
+        "__delattr__",
+        "__dir__",
+        "__doc__",
+        "__eq__",
+        "__format__",
+        "__ge__",
+        "__getattribute__",
+        "__gt__",
+        "__hash__",
+        "__init__",
+        "__init_subclass__",
+        "__le__",
+        "__lt__",
+        "__ne__",
+        "__new__",
+        "__reduce__",
+        "__reduce_ex__",
+        "__repr__",
+        "__setattr__",
+        "__sizeof__",
+        "__str__",
+        "__subclasshook__",
+        "_post_init",
+        "_wrapper_meta_data",
+        "call_method",
+        "cast",
+        "collision_source",
+        "default_material",
+        "frames_per_second",
+        "get_class",
+        "get_default_object",
+        "get_editor_property",
+        "get_fname",
+        "get_full_name",
+        "get_key_frame_index_at_time",
+        "get_name",
+        "get_num_frames",
+        "get_num_key_frames",
+        "get_outer",
+        "get_outermost",
+        "get_path_name",
+        "get_sprite_at_frame",
+        "get_sprite_at_time",
+        "get_total_duration",
+        "get_typed_outer",
+        "get_world",
+        "is_valid_key_frame_index",
+        "modify",
+        "rename",
+        "set_editor_properties",
+        "set_editor_property",
+        "static_class"
+      ],
+      "probe": {
+        "key_frames": "[]"
+      }
+    },
+    "PaperSpriteFactory": {
+      "available": true,
+      "dir": [
+        "__class__",
+        "__delattr__",
+        "__dir__",
+        "__doc__",
+        "__eq__",
+        "__format__",
+        "__ge__",
+        "__getattribute__",
+        "__gt__",
+        "__hash__",
+        "__init__",
+        "__init_subclass__",
+        "__le__",
+        "__lt__",
+        "__ne__",
+        "__new__",
+        "__reduce__",
+        "__reduce_ex__",
+        "__repr__",
+        "__setattr__",
+        "__sizeof__",
+        "__str__",
+        "__subclasshook__",
+        "_post_init",
+        "_wrapper_meta_data",
+        "asset_import_task",
+        "automated_import_data",
+        "call_method",
+        "cast",
+        "context_class",
+        "create_new",
+        "edit_after_new",
+        "editor_import",
+        "formats",
+        "get_class",
+        "get_default_object",
+        "get_editor_property",
+        "get_fname",
+        "get_full_name",
+        "get_name",
+        "get_outer",
+        "get_outermost",
+        "get_path_name",
+        "get_typed_outer",
+        "get_world",
+        "modify",
+        "rename",
+        "script_factory_can_import",
+        "script_factory_create_file",
+        "set_editor_properties",
+        "set_editor_property",
+        "static_class",
+        "supported_class",
+        "text"
+      ],
+      "probe": {}
+    },
+    "WidgetBlueprintFactory": {
+      "available": true,
+      "dir": [
+        "__class__",
+        "__delattr__",
+        "__dir__",
+        "__doc__",
+        "__eq__",
+        "__format__",
+        "__ge__",
+        "__getattribute__",
+        "__gt__",
+        "__hash__",
+        "__init__",
+        "__init_subclass__",
+        "__le__",
+        "__lt__",
+        "__ne__",
+        "__new__",
+        "__reduce__",
+        "__reduce_ex__",
+        "__repr__",
+        "__setattr__",
+        "__sizeof__",
+        "__str__",
+        "__subclasshook__",
+        "_post_init",
+        "_wrapper_meta_data",
+        "asset_import_task",
+        "automated_import_data",
+        "call_method",
+        "cast",
+        "context_class",
+        "create_new",
+        "edit_after_new",
+        "editor_import",
+        "formats",
+        "get_class",
+        "get_default_object",
+        "get_editor_property",
+        "get_fname",
+        "get_full_name",
+        "get_name",
+        "get_outer",
+        "get_outermost",
+        "get_path_name",
+        "get_typed_outer",
+        "get_world",
+        "modify",
+        "rename",
+        "script_factory_can_import",
+        "script_factory_create_file",
+        "set_editor_properties",
+        "set_editor_property",
+        "static_class",
+        "supported_class",
+        "text"
+      ],
+      "probe": {}
+    },
+    "Blueprint": {
+      "available": true,
+      "dir": [
+        "__class__",
+        "__delattr__",
+        "__dir__",
+        "__doc__",
+        "__eq__",
+        "__format__",
+        "__ge__",
+        "__getattribute__",
+        "__gt__",
+        "__hash__",
+        "__init__",
+        "__init_subclass__",
+        "__le__",
+        "__lt__",
+        "__ne__",
+        "__new__",
+        "__reduce__",
+        "__reduce_ex__",
+        "__repr__",
+        "__setattr__",
+        "__sizeof__",
+        "__str__",
+        "__subclasshook__",
+        "_post_init",
+        "_wrapper_meta_data",
+        "call_method",
+        "cast",
+        "get_class",
+        "get_default_object",
+        "get_editor_property",
+        "get_fname",
+        "get_full_name",
+        "get_name",
+        "get_outer",
+        "get_outermost",
+        "get_path_name",
+        "get_typed_outer",
+        "get_world",
+        "modify",
+        "rename",
+        "set_editor_properties",
+        "set_editor_property",
+        "static_class"
+      ],
+      "probe": {}
+    }
+  },
+  "blueprints": {
+    "BP_ArcherTower": {
+      "exists": true,
+      "vars": [],
+      "graphs": {},
+      "cdo": {
+        "always_relevant": {
+          "type": "bool",
+          "value": "False"
+        },
+        "auto_destroy_when_finished": {
+          "type": "bool",
+          "value": "False"
+        },
+        "can_be_damaged": {
+          "type": "bool",
+          "value": "True"
+        },
+        "custom_time_dilation": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "enable_auto_lod_generation": {
+          "type": "bool",
+          "value": "True"
+        },
+        "find_camera_component_when_view_target": {
+          "type": "bool",
+          "value": "True"
+        },
+        "generate_overlap_events_during_level_streaming": {
+          "type": "bool",
+          "value": "False"
+        },
+        "hidden": {
+          "type": "bool",
+          "value": "False"
+        },
+        "initial_life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "instigator": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "min_net_update_frequency": {
+          "type": "float",
+          "value": "2.0"
+        },
+        "net_cull_distance_squared": {
+          "type": "float",
+          "value": "225000000.0"
+        },
+        "net_dormancy": {
+          "type": "NetDormancy",
+          "value": "<NetDormancy.DORM_AWAKE: 1>"
+        },
+        "net_priority": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "net_update_frequency": {
+          "type": "float",
+          "value": "100.0"
+        },
+        "net_use_owner_relevancy": {
+          "type": "bool",
+          "value": "False"
+        },
+        "only_relevant_to_owner": {
+          "type": "bool",
+          "value": "False"
+        },
+        "pivot_offset": {
+          "type": "Vector",
+          "value": "<Struct 'Vector' (0x000001DDC37BA558) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+        },
+        "replicates": {
+          "type": "bool",
+          "value": "False"
+        },
+        "root_component": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "spawn_collision_handling_method": {
+          "type": "SpawnActorCollisionHandlingMethod",
+          "value": "<SpawnActorCollisionHandlingMethod.ALWAYS_SPAWN: 1>"
+        },
+        "sprite_scale": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "tags": {
+          "type": "Array",
+          "value": "[]"
+        }
+      },
+      "components": [],
+      "new_variables": "ERROR:Blueprint: Failed to find property 'new_variables' for attribute 'new_variables' on 'Blueprint'",
+      "function_graphs": "ERROR:Blueprint: Failed to find property 'function_graphs' for attribute 'function_graphs' on 'Blueprint'",
+      "ubergraph_pages": "ERROR:Blueprint: Failed to find property 'ubergraph_pages' for attribute 'ubergraph_pages' on 'Blueprint'",
+      "simple_construction_script": "ERROR:Blueprint: Failed to find property 'simple_construction_script' for attribute 'simple_construction_script' on 'Blueprint'"
+    },
+    "BP_Enemy_Base": {
+      "exists": true,
+      "vars": [],
+      "graphs": {},
+      "cdo": {
+        "always_relevant": {
+          "type": "bool",
+          "value": "False"
+        },
+        "auto_destroy_when_finished": {
+          "type": "bool",
+          "value": "False"
+        },
+        "can_be_damaged": {
+          "type": "bool",
+          "value": "True"
+        },
+        "custom_time_dilation": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "enable_auto_lod_generation": {
+          "type": "bool",
+          "value": "True"
+        },
+        "find_camera_component_when_view_target": {
+          "type": "bool",
+          "value": "True"
+        },
+        "generate_overlap_events_during_level_streaming": {
+          "type": "bool",
+          "value": "False"
+        },
+        "hidden": {
+          "type": "bool",
+          "value": "False"
+        },
+        "initial_life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "instigator": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "min_net_update_frequency": {
+          "type": "float",
+          "value": "2.0"
+        },
+        "net_cull_distance_squared": {
+          "type": "float",
+          "value": "225000000.0"
+        },
+        "net_dormancy": {
+          "type": "NetDormancy",
+          "value": "<NetDormancy.DORM_AWAKE: 1>"
+        },
+        "net_priority": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "net_update_frequency": {
+          "type": "float",
+          "value": "100.0"
+        },
+        "net_use_owner_relevancy": {
+          "type": "bool",
+          "value": "False"
+        },
+        "only_relevant_to_owner": {
+          "type": "bool",
+          "value": "False"
+        },
+        "pivot_offset": {
+          "type": "Vector",
+          "value": "<Struct 'Vector' (0x000001DDC3782558) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+        },
+        "replicates": {
+          "type": "bool",
+          "value": "False"
+        },
+        "root_component": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "spawn_collision_handling_method": {
+          "type": "SpawnActorCollisionHandlingMethod",
+          "value": "<SpawnActorCollisionHandlingMethod.ALWAYS_SPAWN: 1>"
+        },
+        "sprite_scale": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "tags": {
+          "type": "Array",
+          "value": "[]"
+        }
+      },
+      "components": [],
+      "new_variables": "ERROR:Blueprint: Failed to find property 'new_variables' for attribute 'new_variables' on 'Blueprint'",
+      "function_graphs": "ERROR:Blueprint: Failed to find property 'function_graphs' for attribute 'function_graphs' on 'Blueprint'",
+      "ubergraph_pages": "ERROR:Blueprint: Failed to find property 'ubergraph_pages' for attribute 'ubergraph_pages' on 'Blueprint'",
+      "simple_construction_script": "ERROR:Blueprint: Failed to find property 'simple_construction_script' for attribute 'simple_construction_script' on 'Blueprint'"
+    },
+    "BP_EnemySpawner": {
+      "exists": true,
+      "vars": [],
+      "graphs": {},
+      "cdo": {
+        "always_relevant": {
+          "type": "bool",
+          "value": "False"
+        },
+        "auto_destroy_when_finished": {
+          "type": "bool",
+          "value": "False"
+        },
+        "can_be_damaged": {
+          "type": "bool",
+          "value": "True"
+        },
+        "custom_time_dilation": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "enable_auto_lod_generation": {
+          "type": "bool",
+          "value": "True"
+        },
+        "find_camera_component_when_view_target": {
+          "type": "bool",
+          "value": "True"
+        },
+        "generate_overlap_events_during_level_streaming": {
+          "type": "bool",
+          "value": "False"
+        },
+        "hidden": {
+          "type": "bool",
+          "value": "False"
+        },
+        "initial_life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "instigator": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "min_net_update_frequency": {
+          "type": "float",
+          "value": "2.0"
+        },
+        "net_cull_distance_squared": {
+          "type": "float",
+          "value": "225000000.0"
+        },
+        "net_dormancy": {
+          "type": "NetDormancy",
+          "value": "<NetDormancy.DORM_AWAKE: 1>"
+        },
+        "net_priority": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "net_update_frequency": {
+          "type": "float",
+          "value": "100.0"
+        },
+        "net_use_owner_relevancy": {
+          "type": "bool",
+          "value": "False"
+        },
+        "only_relevant_to_owner": {
+          "type": "bool",
+          "value": "False"
+        },
+        "pivot_offset": {
+          "type": "Vector",
+          "value": "<Struct 'Vector' (0x000001DDC369E558) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+        },
+        "replicates": {
+          "type": "bool",
+          "value": "False"
+        },
+        "root_component": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "spawn_collision_handling_method": {
+          "type": "SpawnActorCollisionHandlingMethod",
+          "value": "<SpawnActorCollisionHandlingMethod.ALWAYS_SPAWN: 1>"
+        },
+        "sprite_scale": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "tags": {
+          "type": "Array",
+          "value": "[]"
+        }
+      },
+      "components": [],
+      "new_variables": "ERROR:Blueprint: Failed to find property 'new_variables' for attribute 'new_variables' on 'Blueprint'",
+      "function_graphs": "ERROR:Blueprint: Failed to find property 'function_graphs' for attribute 'function_graphs' on 'Blueprint'",
+      "ubergraph_pages": "ERROR:Blueprint: Failed to find property 'ubergraph_pages' for attribute 'ubergraph_pages' on 'Blueprint'",
+      "simple_construction_script": "ERROR:Blueprint: Failed to find property 'simple_construction_script' for attribute 'simple_construction_script' on 'Blueprint'"
+    },
+    "BP_BuildPedestal": {
+      "exists": true,
+      "vars": [],
+      "graphs": {},
+      "cdo": {
+        "always_relevant": {
+          "type": "bool",
+          "value": "False"
+        },
+        "auto_destroy_when_finished": {
+          "type": "bool",
+          "value": "False"
+        },
+        "can_be_damaged": {
+          "type": "bool",
+          "value": "False"
+        },
+        "collision_component": {
+          "type": "BoxComponent",
+          "value": "<Object '/Game/TowerDefense/Blueprints/BP_BuildPedestal.Default__BP_BuildPedestal_C:CollisionComp' (0x000001DDC3648F00) Class 'BoxComponent'>"
+        },
+        "custom_time_dilation": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "enable_auto_lod_generation": {
+          "type": "bool",
+          "value": "True"
+        },
+        "find_camera_component_when_view_target": {
+          "type": "bool",
+          "value": "True"
+        },
+        "generate_overlap_events_during_level_streaming": {
+          "type": "bool",
+          "value": "False"
+        },
+        "hidden": {
+          "type": "bool",
+          "value": "False"
+        },
+        "initial_life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "instigator": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "min_net_update_frequency": {
+          "type": "float",
+          "value": "2.0"
+        },
+        "net_cull_distance_squared": {
+          "type": "float",
+          "value": "225000000.0"
+        },
+        "net_dormancy": {
+          "type": "NetDormancy",
+          "value": "<NetDormancy.DORM_AWAKE: 1>"
+        },
+        "net_priority": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "net_update_frequency": {
+          "type": "float",
+          "value": "100.0"
+        },
+        "net_use_owner_relevancy": {
+          "type": "bool",
+          "value": "False"
+        },
+        "only_relevant_to_owner": {
+          "type": "bool",
+          "value": "False"
+        },
+        "pivot_offset": {
+          "type": "Vector",
+          "value": "<Struct 'Vector' (0x000001DDC36276D8) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+        },
+        "replicates": {
+          "type": "bool",
+          "value": "False"
+        },
+        "root_component": {
+          "type": "BoxComponent",
+          "value": "<Object '/Game/TowerDefense/Blueprints/BP_BuildPedestal.Default__BP_BuildPedestal_C:CollisionComp' (0x000001DDC3648F00) Class 'BoxComponent'>"
+        },
+        "spawn_collision_handling_method": {
+          "type": "SpawnActorCollisionHandlingMethod",
+          "value": "<SpawnActorCollisionHandlingMethod.ALWAYS_SPAWN: 1>"
+        },
+        "sprite_scale": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "tags": {
+          "type": "Array",
+          "value": "[]"
+        }
+      },
+      "components": [
+        {
+          "name": "CollisionComp",
+          "class": "BoxComponent"
+        },
+        {
+          "name": "Sprite",
+          "class": "BillboardComponent"
+        }
+      ],
+      "new_variables": "ERROR:Blueprint: Failed to find property 'new_variables' for attribute 'new_variables' on 'Blueprint'",
+      "function_graphs": "ERROR:Blueprint: Failed to find property 'function_graphs' for attribute 'function_graphs' on 'Blueprint'",
+      "ubergraph_pages": "ERROR:Blueprint: Failed to find property 'ubergraph_pages' for attribute 'ubergraph_pages' on 'Blueprint'",
+      "simple_construction_script": "ERROR:Blueprint: Failed to find property 'simple_construction_script' for attribute 'simple_construction_script' on 'Blueprint'"
+    },
+    "GM_TowerDefense": {
+      "exists": false
+    },
+    "BP_TD_GameMode": {
+      "exists": true,
+      "vars": [],
+      "graphs": {},
+      "cdo": {
+        "always_relevant": {
+          "type": "bool",
+          "value": "False"
+        },
+        "auto_destroy_when_finished": {
+          "type": "bool",
+          "value": "False"
+        },
+        "can_be_damaged": {
+          "type": "bool",
+          "value": "False"
+        },
+        "custom_time_dilation": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "default_pawn_class": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "enable_auto_lod_generation": {
+          "type": "bool",
+          "value": "True"
+        },
+        "find_camera_component_when_view_target": {
+          "type": "bool",
+          "value": "True"
+        },
+        "game_session_class": {
+          "type": "Class",
+          "value": "<Object '/Script/Engine.GameSession' (0x000001DDB1BC6C00) Class 'Class'>"
+        },
+        "game_state_class": {
+          "type": "Class",
+          "value": "<Object '/Script/Engine.GameStateBase' (0x000001DDB1D03B00) Class 'Class'>"
+        },
+        "generate_overlap_events_during_level_streaming": {
+          "type": "bool",
+          "value": "False"
+        },
+        "hidden": {
+          "type": "bool",
+          "value": "True"
+        },
+        "hud_class": {
+          "type": "Class",
+          "value": "<Object '/Script/Engine.HUD' (0x000001DDB1BDB100) Class 'Class'>"
+        },
+        "initial_life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "instigator": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "min_net_update_frequency": {
+          "type": "float",
+          "value": "2.0"
+        },
+        "net_cull_distance_squared": {
+          "type": "float",
+          "value": "225000000.0"
+        },
+        "net_dormancy": {
+          "type": "NetDormancy",
+          "value": "<NetDormancy.DORM_AWAKE: 1>"
+        },
+        "net_priority": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "net_update_frequency": {
+          "type": "float",
+          "value": "10.0"
+        },
+        "net_use_owner_relevancy": {
+          "type": "bool",
+          "value": "False"
+        },
+        "only_relevant_to_owner": {
+          "type": "bool",
+          "value": "False"
+        },
+        "options_string": {
+          "type": "str",
+          "value": ""
+        },
+        "pauseable": {
+          "type": "bool",
+          "value": "True"
+        },
+        "pivot_offset": {
+          "type": "Vector",
+          "value": "<Struct 'Vector' (0x000001DDC36B9558) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+        },
+        "player_controller_class": {
+          "type": "BlueprintGeneratedClass",
+          "value": "<Object '/Game/TowerDefense/Blueprints/BP_TD_PlayerController.BP_TD_PlayerController_C' (0x000001DDC3629600) Class 'BlueprintGeneratedClass'>"
+        },
+        "player_state_class": {
+          "type": "Class",
+          "value": "<Object '/Script/Engine.PlayerState' (0x000001DDB1B5D300) Class 'Class'>"
+        },
+        "replay_spectator_player_controller_class": {
+          "type": "Class",
+          "value": "<Object '/Script/Engine.PlayerController' (0x000001DDB1D03380) Class 'Class'>"
+        },
+        "replicates": {
+          "type": "bool",
+          "value": "False"
+        },
+        "root_component": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "server_stat_replicator_class": {
+          "type": "Class",
+          "value": "<Object '/Script/Engine.ServerStatReplicator' (0x000001DDB1B55300) Class 'Class'>"
+        },
+        "spawn_collision_handling_method": {
+          "type": "SpawnActorCollisionHandlingMethod",
+          "value": "<SpawnActorCollisionHandlingMethod.ALWAYS_SPAWN: 1>"
+        },
+        "spectator_class": {
+          "type": "Class",
+          "value": "<Object '/Script/Engine.SpectatorPawn' (0x000001DDB1B4C400) Class 'Class'>"
+        },
+        "sprite_scale": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "start_players_as_spectators": {
+          "type": "bool",
+          "value": "False"
+        },
+        "tags": {
+          "type": "Array",
+          "value": "[]"
+        },
+        "use_seamless_travel": {
+          "type": "bool",
+          "value": "False"
+        }
+      },
+      "components": [],
+      "new_variables": "ERROR:Blueprint: Failed to find property 'new_variables' for attribute 'new_variables' on 'Blueprint'",
+      "function_graphs": "ERROR:Blueprint: Failed to find property 'function_graphs' for attribute 'function_graphs' on 'Blueprint'",
+      "ubergraph_pages": "ERROR:Blueprint: Failed to find property 'ubergraph_pages' for attribute 'ubergraph_pages' on 'Blueprint'",
+      "simple_construction_script": "ERROR:Blueprint: Failed to find property 'simple_construction_script' for attribute 'simple_construction_script' on 'Blueprint'"
+    },
+    "BP_TD_PlayerController": {
+      "exists": true,
+      "vars": [],
+      "graphs": {},
+      "cdo": {
+        "always_relevant": {
+          "type": "bool",
+          "value": "False"
+        },
+        "auto_destroy_when_finished": {
+          "type": "bool",
+          "value": "False"
+        },
+        "can_be_damaged": {
+          "type": "bool",
+          "value": "False"
+        },
+        "cheat_class": {
+          "type": "Class",
+          "value": "<Object '/Script/Engine.CheatManager' (0x000001DDB1BE1800) Class 'Class'>"
+        },
+        "cheat_manager": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "click_event_keys": {
+          "type": "Array",
+          "value": "[{}]"
+        },
+        "current_click_trace_channel": {
+          "type": "CollisionChannel",
+          "value": "<CollisionChannel.ECC_WORLD_STATIC: 0>"
+        },
+        "current_mouse_cursor": {
+          "type": "MouseCursor",
+          "value": "<MouseCursor.NONE: 0>"
+        },
+        "custom_time_dilation": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "default_click_trace_channel": {
+          "type": "CollisionChannel",
+          "value": "<CollisionChannel.ECC_BUILD_INTERACT: 14>"
+        },
+        "default_mouse_cursor": {
+          "type": "MouseCursor",
+          "value": "<MouseCursor.DEFAULT: 1>"
+        },
+        "enable_auto_lod_generation": {
+          "type": "bool",
+          "value": "True"
+        },
+        "enable_click_events": {
+          "type": "bool",
+          "value": "False"
+        },
+        "enable_mouse_over_events": {
+          "type": "bool",
+          "value": "True"
+        },
+        "enable_touch_events": {
+          "type": "bool",
+          "value": "True"
+        },
+        "enable_touch_over_events": {
+          "type": "bool",
+          "value": "False"
+        },
+        "find_camera_component_when_view_target": {
+          "type": "bool",
+          "value": "True"
+        },
+        "force_feedback_enabled": {
+          "type": "bool",
+          "value": "True"
+        },
+        "generate_overlap_events_during_level_streaming": {
+          "type": "bool",
+          "value": "False"
+        },
+        "hidden": {
+          "type": "bool",
+          "value": "True"
+        },
+        "hit_result_trace_distance": {
+          "type": "float",
+          "value": "100000.0"
+        },
+        "initial_life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "input_pitch_scale": {
+          "type": "float",
+          "value": "-2.5"
+        },
+        "input_roll_scale": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "input_yaw_scale": {
+          "type": "float",
+          "value": "2.5"
+        },
+        "instigator": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "life_span": {
+          "type": "float",
+          "value": "0.0"
+        },
+        "look_right_scale": {
+          "type": "float",
+          "value": "2.5"
+        },
+        "look_up_scale": {
+          "type": "float",
+          "value": "-2.5"
+        },
+        "min_net_update_frequency": {
+          "type": "float",
+          "value": "2.0"
+        },
+        "net_cull_distance_squared": {
+          "type": "float",
+          "value": "225000000.0"
+        },
+        "net_dormancy": {
+          "type": "NetDormancy",
+          "value": "<NetDormancy.DORM_AWAKE: 1>"
+        },
+        "net_priority": {
+          "type": "float",
+          "value": "3.0"
+        },
+        "net_update_frequency": {
+          "type": "float",
+          "value": "100.0"
+        },
+        "net_use_owner_relevancy": {
+          "type": "bool",
+          "value": "False"
+        },
+        "on_instigated_any_damage": {
+          "type": "InstigatedAnyDamageSignature",
+          "value": "<Multicast delegate 'InstigatedAnyDamageSignature' (0x000001DDC35EEE10) <Unbound>>"
+        },
+        "only_relevant_to_owner": {
+          "type": "bool",
+          "value": "True"
+        },
+        "pivot_offset": {
+          "type": "Vector",
+          "value": "<Struct 'Vector' (0x000001DDC35EEC58) {x: 0.000000, y: 0.000000, z: 0.000000}>"
+        },
+        "player_camera": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "player_camera_class": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "player_camera_manager": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "player_camera_manager_class": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "player_is_waiting": {
+          "type": "bool",
+          "value": "False"
+        },
+        "player_replication_info": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "player_state": {
+          "type": "NoneType",
+          "value": "None"
+        },
+        "replicates": {
+          "type": "bool",
+          "value": "False"
+        },
+        "root_component": {
+          "type": "SceneComponent",
+          "value": "<Object '/Game/TowerDefense/Blueprints/BP_TD_PlayerController.Default__BP_TD_PlayerController_C:TransformComponent0' (0x000001DDC3679300) Class 'SceneComponent'>"
+        },
+        "should_perform_full_tick_when_paused": {
+          "type": "bool",
+          "value": "False"
+        },
+        "show_mouse_cursor": {
+          "type": "bool",
+          "value": "True"
+        },
+        "smooth_target_view_rotation_speed": {
+          "type": "float",
+          "value": "20.0"
+        },
+        "spawn_collision_handling_method": {
+          "type": "SpawnActorCollisionHandlingMethod",
+          "value": "<SpawnActorCollisionHandlingMethod.ALWAYS_SPAWN: 1>"
+        },
+        "sprite_scale": {
+          "type": "float",
+          "value": "1.0"
+        },
+        "tags": {
+          "type": "Array",
+          "value": "[]"
+        }
+      },
+      "components": [
+        {
+          "name": "TransformComponent0",
+          "class": "SceneComponent"
+        }
+      ],
+      "new_variables": "ERROR:Blueprint: Failed to find property 'new_variables' for attribute 'new_variables' on 'Blueprint'",
+      "function_graphs": "ERROR:Blueprint: Failed to find property 'function_graphs' for attribute 'function_graphs' on 'Blueprint'",
+      "ubergraph_pages": "ERROR:Blueprint: Failed to find property 'ubergraph_pages' for attribute 'ubergraph_pages' on 'Blueprint'",
+      "simple_construction_script": "ERROR:Blueprint: Failed to find property 'simple_construction_script' for attribute 'simple_construction_script' on 'Blueprint'"
+    }
+  }
+}
