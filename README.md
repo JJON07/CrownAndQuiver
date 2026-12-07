@@ -1,6 +1,6 @@
 # Crown & Quiver (`TD_2_5D`)
 
-Jogo **Tower Defense 2D top-down** em pixel art medieval, single-player local, desenvolvido na **Unreal Engine 4.27.2** utilizando **100% Blueprints** (sem código C++ ou pasta `Source/`).
+Jogo **Tower Defense 2D top-down** em pixel art medieval, single-player local, desenvolvido na **Unreal Engine 4.27.2** utilizando **100% Blueprints** 
 
 ---
 
